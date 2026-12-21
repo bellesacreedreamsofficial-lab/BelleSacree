@@ -36,50 +36,57 @@ body {
 a { color: inherit; text-decoration: none; }
 
 header {
+  position: sticky;
+  top: 0;
+  z-index: 10;
   min-height: 76px;
-  padding: 18px 8%;
+  padding: 15px 8%;
   display: flex;
   align-items: center;
   justify-content: space-between;
+  background: rgba(11,25,18,.96);
   border-bottom: 1px solid var(--line);
 }
 
 .logo {
   font-family: 'Cormorant Garamond', serif;
-  font-size: 31px;
+  font-size: 32px;
   letter-spacing: 2px;
   color: var(--gold);
 }
 
-nav { display: flex; gap: 27px; }
+nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 25px;
+}
 
 nav a {
   color: var(--muted);
-  font-size: 11px;
+  font-size: 10px;
   letter-spacing: 2px;
   text-transform: uppercase;
-  transition: color .3s;
 }
 
 nav a:hover { color: var(--gold); }
 
 .hero {
-  min-height: 610px;
-  padding: 100px 9%;
+  min-height: 570px;
+  padding: 110px 9%;
   display: flex;
   flex-direction: column;
   justify-content: center;
   align-items: center;
   text-align: center;
   background:
-    radial-gradient(ellipse at 50% 35%, rgba(70,95,67,.28), transparent 65%),
+    radial-gradient(ellipse at 50% 35%, rgba(70,95,67,.3), transparent 65%),
     linear-gradient(180deg, var(--forest), var(--deep));
 }
 
-.eyebrow {
+.eyebrow, .section-label {
   color: var(--gold);
   font-size: 10px;
-  letter-spacing: 5px;
+  letter-spacing: 4px;
   text-transform: uppercase;
 }
 
@@ -90,50 +97,42 @@ h1, h2, h3 {
 
 .hero h1 {
   max-width: 850px;
-  margin: 22px 0;
-  font-size: clamp(45px, 7vw, 82px);
+  margin: 24px 0;
+  font-size: clamp(46px, 7vw, 82px);
   line-height: 1.05;
-  color: var(--pale);
 }
 
 .hero p {
-  max-width: 520px;
+  max-width: 540px;
   color: var(--muted);
   font-size: 14px;
 }
 
-.gold-button {
+.button {
   display: inline-block;
-  margin-top: 27px;
-  padding: 12px 28px;
+  margin: 10px 7px;
+  padding: 12px 24px;
   border: 1px solid var(--gold);
   color: var(--gold);
-  font-size: 11px;
+  font-size: 10px;
   letter-spacing: 2px;
   text-transform: uppercase;
   transition: .3s;
 }
 
-.gold-button:hover {
+.button:hover {
   background: var(--gold);
   color: var(--deep);
 }
 
 section {
   padding: 85px 10%;
-  scroll-margin-top: 25px;
-}
-
-.section-label {
-  color: var(--gold);
-  font-size: 10px;
-  letter-spacing: 4px;
-  text-transform: uppercase;
+  scroll-margin-top: 90px;
 }
 
 .section-title {
-  font-size: clamp(34px, 5vw, 49px);
-  margin: 10px 0 25px;
+  font-size: clamp(36px, 5vw, 52px);
+  margin: 8px 0 20px;
 }
 
 .intro {
@@ -141,56 +140,62 @@ section {
   color: var(--muted);
 }
 
-.books {
-  background: #102319;
+.books { background: #102319; }
+
+.book-layout {
+  display: grid;
+  grid-template-columns: minmax(180px, 320px) 1fr;
+  align-items: center;
+  gap: 55px;
+  margin-top: 45px;
 }
 
-.book-card {
-  max-width: 850px;
-  margin-top: 35px;
-  padding: 38px;
-  border: 1px solid var(--line);
-  background: rgba(5,15,10,.25);
+.cover {
+  width: 100%;
+  max-width: 320px;
+  height: auto;
+  display: block;
+  margin: auto;
+  box-shadow: 0 18px 45px rgba(0,0,0,.45);
+  border: 1px solid rgba(214,189,131,.35);
 }
 
-.book-card h3 {
+.book-details h3 {
   color: var(--gold);
-  font-size: 35px;
-  line-height: 1.2;
-  margin: 0 0 5px;
+  font-size: 38px;
+  line-height: 1.15;
+  margin: 0;
 }
 
 .book-subtitle {
   color: var(--muted);
-  font-size: 12px;
-  letter-spacing: 2px;
+  font-size: 11px;
+  letter-spacing: 3px;
   text-transform: uppercase;
 }
 
 .book-list {
-  margin: 28px 0;
-  padding: 0;
   list-style: none;
+  padding: 0;
+  margin: 25px 0;
 }
 
 .book-list li {
-  padding: 10px 0;
+  padding: 9px 0;
   border-bottom: 1px solid var(--line);
   font-family: 'Cormorant Garamond', serif;
-  font-size: 23px;
+  font-size: 22px;
 }
 
 .description {
   color: var(--muted);
-  font-size: 14px;
+  font-size: 13px;
 }
 
-.about {
-  background: var(--deep);
-}
+.about { background: var(--deep); }
 
 .about-content {
-  max-width: 720px;
+  max-width: 750px;
 }
 
 .about-content p {
@@ -198,10 +203,42 @@ section {
   font-size: 15px;
 }
 
+.reader {
+  background: #102319;
+}
+
+.social-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 16px;
+  margin-top: 30px;
+}
+
+.social-card {
+  padding: 25px;
+  border: 1px solid var(--line);
+  transition: .3s;
+}
+
+.social-card:hover {
+  border-color: var(--gold);
+  background: rgba(214,189,131,.05);
+}
+
+.social-card h3 {
+  color: var(--gold);
+  font-size: 27px;
+  margin: 0 0 5px;
+}
+
+.social-card p {
+  color: var(--muted);
+  font-size: 12px;
+}
+
 .contact {
   text-align: center;
-  background:
-    radial-gradient(ellipse at center, rgba(70,95,67,.2), transparent 70%);
+  background: radial-gradient(ellipse at center, rgba(70,95,67,.2), transparent 70%);
 }
 
 .email {
@@ -209,11 +246,11 @@ section {
   margin-top: 15px;
   color: var(--gold);
   border-bottom: 1px solid var(--gold);
-  font-size: 15px;
+  font-size: 14px;
 }
 
 footer {
-  padding: 28px 8%;
+  padding: 30px 8%;
   text-align: center;
   border-top: 1px solid var(--line);
   color: var(--muted);
@@ -221,23 +258,28 @@ footer {
   letter-spacing: 1px;
 }
 
-@media (max-width: 600px) {
+@media (max-width: 700px) {
   header {
     flex-direction: column;
     gap: 12px;
   }
 
-  nav { gap: 17px; }
+  nav { justify-content: center; gap: 16px; }
 
   nav a { font-size: 9px; }
 
-  .hero { min-height: 530px; }
+  .hero { min-height: 500px; }
 
   section { padding: 65px 7%; }
 
-  .book-card { padding: 23px; }
+  .book-layout {
+    grid-template-columns: 1fr;
+    gap: 35px;
+  }
 
-  .email { font-size: 13px; }
+  .cover { max-width: 260px; }
+
+  .social-grid { grid-template-columns: 1fr; }
 }
 </style>
 </head>
@@ -250,6 +292,7 @@ footer {
     <a href="#home">Home</a>
     <a href="#books">Books</a>
     <a href="#about">About</a>
+    <a href="#reader">Readers</a>
     <a href="#contact">Contact</a>
   </nav>
 </header>
@@ -267,7 +310,7 @@ footer {
     and imagination intertwine.
   </p>
 
-  <a class="gold-button" href="#books">Discover the Stories</a>
+  <a class="button" href="#books">Discover the Stories</a>
 </section>
 
 <section class="books" id="books">
@@ -279,49 +322,64 @@ footer {
     Discover the complete young adult dark fantasy trilogy.
   </p>
 
-  <div class="book-card">
-    <div class="book-subtitle">The Complete Trilogy</div>
+  <div class="book-layout">
 
-    <h3>The Reality or The Dream?</h3>
+    <img
+      class="cover"
+      src="The%20Reality%20or%20The%20Dream-5.jpeg"
+      alt="The Reality or The Dream? The Complete Trilogy by BelleSacree"
+    >
 
-    <ul class="book-list">
-      <li>Book I · The Secrets Beneath Reality</li>
-      <li>Book II · The Unwritten Truth</li>
-      <li>Book III · The Last Dream</li>
-    </ul>
+    <div class="book-details">
+      <div class="book-subtitle">The Complete Trilogy</div>
 
-    <p class="description">
-      Sacrée has started dreaming about a man named
-      Rejeté every night. Every morning, she forgets his name.
+      <h3>The Reality or The Dream?</h3>
 
-      <br><br>
+      <ul class="book-list">
+        <li>Book I · The Secrets Beneath Reality</li>
+        <li>Book II · The Unwritten Truth</li>
+        <li>Book III · The Last Dream</li>
+      </ul>
 
-      What happens when the past refuses to stay buried,
-      and the line between reality and dreams begins to disappear?
+      <p class="description">
+        Sacrée has started dreaming about a man named Rejeté
+        every night. Every morning, she forgets his name.
+        <br><br>
 
-      <br><br>
+        What happens when the past refuses to stay buried,
+        and the line between reality and dreams begins to disappear?
+        <br><br>
 
-      Long before Sacrée knew there was a world beyond her own,
-      a bond between Angel and Menteur changed everything.
-      Betrayal followed, then an imprisonment that should
-      never have happened, and a prophecy whose consequences
-      would reach far beyond its beginning.
+        Long before Sacrée knew there was a world beyond her own,
+        a bond between Angel and Menteur changed everything.
+        Betrayal followed, then an imprisonment that should
+        never have happened, and a prophecy whose consequences
+        would reach far beyond its beginning.
+        <br><br>
 
-      <br><br>
+        Centuries later, Sacrée is caught in a mystery she never
+        asked for. Strange encounters, forgotten histories,
+        and impossible connections pull her towards something
+        she was never meant to discover.
+        <br><br>
 
-      Centuries later, Sacrée is caught in a mystery she never
-      asked for. Strange encounters, forgotten histories,
-      and impossible connections pull her towards something
-      she was never meant to discover.
-    </p>
+        Three books. One tangled history.
+      </p>
 
-    <!-- Replace this link with your actual Amazon book URL -->
-    <a class="gold-button"
-       href="PASTE-YOUR-AMAZON-BOOK-LINK-HERE"
-       target="_blank"
-       rel="noopener noreferrer">
-       Find the Trilogy on Amazon
-    </a>
+      <a class="button"
+         href="https://www.amazon.com/dp/B0HTK9YST5"
+         target="_blank"
+         rel="noopener noreferrer">
+        Find on Amazon
+      </a>
+
+      <a class="button"
+         href="https://books2read.com/u/ZwxYYE"
+         target="_blank"
+         rel="noopener noreferrer">
+        Explore Other Stores
+      </a>
+    </div>
   </div>
 </section>
 
@@ -350,12 +408,58 @@ footer {
   </div>
 </section>
 
+<section class="reader" id="reader">
+  <div class="section-label">Beyond the Pages</div>
+  <h2 class="section-title">For the Readers</h2>
+
+  <p class="intro">
+    Discover new chapters, follow the stories,
+    and find BelleSacree across these platforms.
+  </p>
+
+  <div class="social-grid">
+
+    <a class="social-card"
+       href="https://www.wattpad.com/user/BelleSacree"
+       target="_blank" rel="noopener noreferrer">
+      <h3>Wattpad</h3>
+      <p>Explore the stories and discover new chapters.</p>
+      <span class="section-label">Visit Profile ↗</span>
+    </a>
+
+    <a class="social-card"
+       href="https://www.instagram.com/bellesacreedreams.official/"
+       target="_blank" rel="noopener noreferrer">
+      <h3>Instagram</h3>
+      <p>Updates, excerpts, and glimpses beyond the pages.</p>
+      <span class="section-label">Follow Along ↗</span>
+    </a>
+
+    <a class="social-card"
+       href="https://www.amazon.com/dp/B0HTK9YST5"
+       target="_blank" rel="noopener noreferrer">
+      <h3>Amazon</h3>
+      <p>Discover The Reality or The Dream? — The Complete Trilogy.</p>
+      <span class="section-label">Explore the Book ↗</span>
+    </a>
+
+    <a class="social-card"
+       href="https://books2read.com/u/ZwxYYE"
+       target="_blank" rel="noopener noreferrer">
+      <h3>Books2Read</h3>
+      <p>Find the trilogy through other available book retailers.</p>
+      <span class="section-label">Find the Book ↗</span>
+    </a>
+
+  </div>
+</section>
+
 <section class="contact" id="contact">
   <div class="section-label">Get in Touch</div>
   <h2 class="section-title">Contact</h2>
 
   <p class="intro" style="margin:auto;">
-    For reader messages, book enquiries, and other
+    For reader messages, book enquiries, and
     author-related correspondence:
   </p>
 
