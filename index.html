@@ -5,11 +5,11 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <meta name="description" content="The official website of BelleSacree, independent author of dark fantasy, mysteries, and dreamlike fiction. Explore The Reality or The Dream? — The Complete Trilogy.">
+    <meta name="description" content="The official website of BelleSacree, independent author of dark fantasy, mysteries, and dreamlike fiction. Discover The Reality or The Dream? — The Complete Trilogy.">
 
     <meta name="theme-color" content="#0B1912">
 
-    <title>BelleSacree | Official Author Website</title>
+    <title>BelleSacree | Official Website</title>
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -20,12 +20,12 @@
         :root {
             --forest: #132A1E;
             --deep: #0B1912;
-            --deepest: #07110C;
+            --dark: #07110C;
             --gold: #D6BD83;
             --cream: #E8DDC4;
             --muted: #B6B19F;
             --line: rgba(214, 189, 131, 0.22);
-            --card: rgba(19, 42, 30, 0.72);
+            --card: rgba(19, 42, 30, 0.58);
         }
 
         * {
@@ -42,17 +42,11 @@
         body {
             background:
                 radial-gradient(
-                    circle at 15% 5%,
-                    rgba(39, 75, 51, 0.26),
-                    transparent 30%
+                    ellipse at 50% 0%,
+                    rgba(36, 68, 45, 0.28),
+                    transparent 55%
                 ),
-                radial-gradient(
-                    circle at 90% 45%,
-                    rgba(38, 63, 46, 0.16),
-                    transparent 28%
-                ),
-                var(--deepest);
-
+                var(--dark);
             color: var(--cream);
             font-family: "DM Sans", sans-serif;
             font-weight: 300;
@@ -74,23 +68,23 @@
             margin: 0 auto;
         }
 
-        /* HEADER */
+        /* NAVIGATION */
 
         header {
             position: sticky;
             top: 0;
             z-index: 100;
-            background: rgba(7, 17, 12, 0.92);
+            background: rgba(7, 17, 12, 0.91);
             backdrop-filter: blur(14px);
             border-bottom: 1px solid var(--line);
         }
 
         .navbar {
-            min-height: 78px;
+            min-height: 76px;
             display: flex;
             align-items: center;
             justify-content: space-between;
-            gap: 30px;
+            gap: 25px;
         }
 
         .logo {
@@ -105,12 +99,12 @@
         nav {
             display: flex;
             align-items: center;
-            gap: 27px;
+            gap: 28px;
         }
 
         nav a {
             color: var(--muted);
-            font-size: 12px;
+            font-size: 11px;
             letter-spacing: 1.5px;
             text-transform: uppercase;
             transition: color 0.25s ease;
@@ -120,75 +114,71 @@
             color: var(--gold);
         }
 
-        /* GENERAL */
+        /* TYPOGRAPHY AND SHARED ELEMENTS */
 
         .eyebrow {
             color: var(--gold);
-            font-size: 11px;
+            font-size: 10px;
             font-weight: 500;
             letter-spacing: 3px;
             text-transform: uppercase;
         }
 
+        .gold-line {
+            width: 58px;
+            height: 1px;
+            margin-top: 22px;
+            background: var(--gold);
+        }
+
         .section {
-            padding: 105px 0;
+            padding: 95px 0;
         }
 
         .section-heading {
-            max-width: 700px;
+            max-width: 680px;
             margin-bottom: 42px;
         }
 
         .section-heading h2 {
             margin-top: 12px;
             font-family: "Cormorant Garamond", serif;
-            font-size: clamp(38px, 5vw, 54px);
+            font-size: clamp(39px, 5vw, 55px);
             font-weight: 500;
-            line-height: 1.08;
-            color: var(--cream);
+            line-height: 1.1;
         }
 
         .section-heading p {
-            max-width: 620px;
-            margin-top: 17px;
+            margin-top: 15px;
             color: var(--muted);
-            font-size: 14px;
-        }
-
-        .gold-line {
-            width: 62px;
-            height: 1px;
-            margin-top: 24px;
-            background: var(--gold);
+            font-size: 13px;
         }
 
         .button {
             display: inline-flex;
             align-items: center;
             justify-content: center;
-            min-height: 48px;
-            padding: 12px 22px;
+            min-height: 45px;
+            padding: 11px 20px;
             border: 1px solid var(--gold);
-            font-size: 11px;
+            color: var(--gold);
+            font-size: 10px;
             font-weight: 500;
             letter-spacing: 1.3px;
             text-align: center;
             text-transform: uppercase;
-            transition:
-                background 0.25s ease,
-                color 0.25s ease,
-                transform 0.25s ease;
+            transition: all 0.25s ease;
         }
 
         .button:hover {
-            transform: translateY(-2px);
             background: var(--gold);
-            color: var(--deepest);
+            color: var(--dark);
+            transform: translateY(-2px);
         }
 
         .button-filled {
             background: var(--gold);
-            color: var(--deepest);
+            color: var(--dark);
         }
 
         .button-filled:hover {
@@ -196,236 +186,245 @@
             border-color: var(--cream);
         }
 
-        .button-row {
-            display: flex;
-            flex-wrap: wrap;
-            gap: 13px;
-            margin-top: 28px;
-        }
-
-        /* HERO */
+        /* HOMEPAGE */
 
         .hero {
-            min-height: 650px;
+            min-height: 615px;
             display: grid;
             grid-template-columns: 1.1fr 0.9fr;
             align-items: center;
-            gap: 65px;
-            padding-top: 75px;
-            padding-bottom: 95px;
+            gap: 70px;
+            padding-top: 65px;
+            padding-bottom: 75px;
         }
 
-        .hero-copy h1 {
-            margin-top: 20px;
+        .hero h1 {
+            margin-top: 18px;
             font-family: "Cormorant Garamond", serif;
-            font-size: clamp(54px, 7vw, 86px);
+            font-size: clamp(63px, 8vw, 91px);
             font-weight: 500;
-            line-height: 0.98;
-            letter-spacing: -1.5px;
+            line-height: 0.93;
+            letter-spacing: -1px;
         }
 
-        .hero-copy h1 span {
+        .hero h1 span {
             display: block;
             color: var(--gold);
             font-style: italic;
         }
 
         .hero-subtitle {
-            margin-top: 18px;
+            margin-top: 19px;
             color: var(--gold);
             font-family: "Cormorant Garamond", serif;
-            font-size: 26px;
+            font-size: 25px;
             letter-spacing: 1px;
         }
 
-        .hero-copy p {
-            max-width: 510px;
-            margin-top: 22px;
-            color: var(--muted);
-            font-size: 15px;
-            line-height: 1.9;
-        }
-
-        .hero-art {
-            position: relative;
-            display: flex;
-            justify-content: center;
-            align-items: center;
-        }
-
-        .hero-art::before {
-            content: "";
-            position: absolute;
-            width: 88%;
-            aspect-ratio: 1;
-            border: 1px solid rgba(214, 189, 131, 0.22);
-            border-radius: 50%;
-            box-shadow:
-                0 0 70px rgba(50, 88, 55, 0.12),
-                inset 0 0 70px rgba(50, 88, 55, 0.08);
-        }
-
-        .hero-art img {
-            position: relative;
-            width: min(330px, 78%);
-            max-height: 480px;
-            object-fit: contain;
-            filter: drop-shadow(0 25px 35px rgba(0, 0, 0, 0.5));
-            transition: transform 0.4s ease;
-        }
-
-        .hero-art img:hover {
-            transform: translateY(-7px);
-        }
-
-        /* COMPLETE TRILOGY */
-
-        .featured-section {
-            background:
-                linear-gradient(
-                    120deg,
-                    rgba(19, 42, 30, 0.68),
-                    rgba(11, 25, 18, 0.9)
-                );
-            border-top: 1px solid var(--line);
-            border-bottom: 1px solid var(--line);
-        }
-
-        .featured-layout {
-            display: grid;
-            grid-template-columns: 0.72fr 1.28fr;
-            align-items: center;
-            gap: 70px;
-        }
-
-        .featured-cover {
-            display: flex;
-            justify-content: center;
-        }
-
-        .featured-cover img {
-            width: min(310px, 100%);
-            max-height: 450px;
-            object-fit: contain;
-            box-shadow: 0 25px 55px rgba(0, 0, 0, 0.42);
-            transition: transform 0.35s ease;
-        }
-
-        .featured-cover img:hover {
-            transform: translateY(-5px);
-        }
-
-        .featured-copy h2 {
-            margin-top: 12px;
-            font-family: "Cormorant Garamond", serif;
-            font-size: clamp(39px, 5vw, 55px);
-            font-weight: 500;
-            line-height: 1.08;
-        }
-
-        .featured-copy > p {
-            margin-top: 18px;
+        .hero-description {
+            max-width: 490px;
+            margin-top: 19px;
             color: var(--muted);
             font-size: 14px;
             line-height: 1.9;
         }
 
-        .edition-options {
+        .hero-buttons {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+            margin-top: 27px;
+        }
+
+        .hero-image {
+            position: relative;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .hero-image::before {
+            content: "";
+            position: absolute;
+            width: 90%;
+            aspect-ratio: 1;
+            border: 1px solid var(--line);
+            border-radius: 50%;
+            box-shadow: 0 0 75px rgba(53, 89, 55, 0.13);
+        }
+
+        .hero-image img {
+            position: relative;
+            width: min(340px, 82%);
+            max-height: 465px;
+            object-fit: contain;
+            filter: drop-shadow(0 22px 32px rgba(0, 0, 0, 0.45));
+            transition: transform 0.4s ease;
+        }
+
+        .hero-image img:hover {
+            transform: translateY(-6px);
+        }
+
+        /* COMPLETE TRILOGY */
+
+        .books-feature {
+            background:
+                linear-gradient(
+                    110deg,
+                    rgba(19, 42, 30, 0.82),
+                    rgba(11, 25, 18, 0.83)
+                );
+            border-top: 1px solid var(--line);
+            border-bottom: 1px solid var(--line);
+        }
+
+        .feature-layout {
+            display: grid;
+            grid-template-columns: 0.75fr 1.25fr;
+            align-items: center;
+            gap: 65px;
+        }
+
+        .feature-cover {
+            display: flex;
+            justify-content: center;
+        }
+
+        .feature-cover img {
+            width: min(310px, 100%);
+            max-height: 440px;
+            object-fit: contain;
+            box-shadow: 0 24px 50px rgba(0, 0, 0, 0.4);
+            transition: transform 0.35s ease;
+        }
+
+        .feature-cover img:hover {
+            transform: translateY(-5px);
+        }
+
+        .feature-content h2 {
+            margin-top: 11px;
+            font-family: "Cormorant Garamond", serif;
+            font-size: clamp(40px, 5vw, 57px);
+            font-weight: 500;
+            line-height: 1.06;
+        }
+
+        .feature-description {
+            margin-top: 17px;
+            color: var(--muted);
+            font-size: 13px;
+            line-height: 1.9;
+        }
+
+        .edition-notes {
             display: grid;
             grid-template-columns: 1fr 1fr;
-            gap: 15px;
-            margin-top: 30px;
+            gap: 14px;
+            margin-top: 25px;
         }
 
-        .edition-card {
-            padding: 23px;
-            background: rgba(7, 17, 12, 0.48);
+        .exclusive-note {
+            padding: 19px 20px;
             border: 1px solid var(--line);
+            background: rgba(7, 17, 12, 0.35);
         }
 
-        .edition-card h3 {
-            margin-bottom: 9px;
+        .exclusive-note strong {
+            display: block;
+            margin-bottom: 8px;
             color: var(--gold);
+            font-family: "Cormorant Garamond", serif;
+            font-size: 23px;
+            font-weight: 500;
+            line-height: 1.2;
+        }
+
+        .exclusive-note p {
+            color: var(--muted);
+            font-size: 11px;
+            line-height: 1.8;
+        }
+
+        .store-options {
+            margin-top: 25px;
+            padding: 21px 22px;
+            border-left: 2px solid var(--gold);
+            background: rgba(214, 189, 131, 0.055);
+        }
+
+        .store-options h3 {
+            color: var(--cream);
             font-family: "Cormorant Garamond", serif;
             font-size: 25px;
             font-weight: 500;
         }
 
-        .edition-card p {
+        .store-options p {
+            margin-top: 8px;
             color: var(--muted);
             font-size: 12px;
-            line-height: 1.8;
+            line-height: 1.85;
         }
 
-        .edition-card .button {
-            width: 100%;
-            margin-top: 18px;
-            padding: 11px 12px;
-            font-size: 10px;
-        }
-
-        .india-note {
-            margin-top: 18px;
-            padding: 15px 18px;
-            border-left: 2px solid var(--gold);
-            background: rgba(214, 189, 131, 0.07);
-            color: var(--muted);
-            font-size: 12px;
-            line-height: 1.8;
-        }
-
-        .india-note strong {
+        .store-options strong {
             color: var(--gold);
             font-weight: 500;
         }
 
-        .retailer-link {
-            display: inline-block;
-            margin-top: 18px;
-            color: var(--gold);
-            font-size: 12px;
-            letter-spacing: 0.5px;
-            border-bottom: 1px solid var(--line);
-            padding-bottom: 3px;
-            transition: color 0.2s ease;
+        .store-buttons {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 11px;
+            margin-top: 17px;
         }
 
-        .retailer-link:hover {
-            color: var(--cream);
+        .store-buttons .button {
+            font-size: 9px;
+            padding: 10px 14px;
         }
 
-        /* BOOK COLLECTIONS */
+        .india-option {
+            margin-top: 19px;
+            padding-top: 17px;
+            border-top: 1px solid var(--line);
+        }
+
+        .india-option p {
+            margin-top: 5px;
+        }
+
+        /* INDIVIDUAL BOOK COLLECTIONS */
 
         .book-grid {
             display: grid;
             grid-template-columns: repeat(3, 1fr);
-            gap: 25px;
+            gap: 24px;
         }
 
         .book-card {
             min-width: 0;
-            padding: 18px;
+            padding: 17px;
             background: var(--card);
             border: 1px solid var(--line);
-            transition:
-                transform 0.3s ease,
-                border-color 0.3s ease;
+            transition: border-color 0.3s ease, transform 0.3s ease;
         }
 
         .book-card:hover {
-            transform: translateY(-6px);
-            border-color: rgba(214, 189, 131, 0.58);
+            border-color: rgba(214, 189, 131, 0.62);
+            transform: translateY(-5px);
         }
 
         .book-image {
             display: block;
             overflow: hidden;
-            background: rgba(7, 17, 12, 0.5);
+            background: rgba(7, 17, 12, 0.4);
         }
 
         .book-image img {
             width: 100%;
-            height: 360px;
+            height: 350px;
             object-fit: contain;
             transition: transform 0.4s ease;
         }
@@ -434,40 +433,40 @@
             transform: scale(1.025);
         }
 
-        .book-info {
-            padding: 20px 3px 5px;
+        .book-details {
+            padding: 18px 3px 5px;
         }
 
         .book-number {
             color: var(--gold);
-            font-size: 10px;
+            font-size: 9px;
             letter-spacing: 2px;
             text-transform: uppercase;
         }
 
-        .book-info h3 {
+        .book-details h3 {
             margin-top: 7px;
             font-family: "Cormorant Garamond", serif;
             font-size: 25px;
             font-weight: 500;
-            line-height: 1.15;
+            line-height: 1.16;
         }
 
-        .book-info p {
-            margin-top: 9px;
+        .book-details p {
+            margin-top: 8px;
             color: var(--muted);
-            font-size: 12px;
+            font-size: 11px;
         }
 
         .book-link {
             display: inline-block;
-            margin-top: 16px;
+            margin-top: 14px;
+            padding-bottom: 3px;
+            border-bottom: 1px solid var(--line);
             color: var(--gold);
-            font-size: 11px;
+            font-size: 10px;
             letter-spacing: 1.2px;
             text-transform: uppercase;
-            border-bottom: 1px solid var(--line);
-            padding-bottom: 4px;
             transition: color 0.2s ease;
         }
 
@@ -475,128 +474,128 @@
             color: var(--cream);
         }
 
-        .collection-note {
-            margin-top: 28px;
+        .collection-footer {
+            margin-top: 26px;
             color: var(--muted);
             font-size: 12px;
         }
 
-        .collection-note a {
+        .collection-footer a {
             color: var(--gold);
             border-bottom: 1px solid var(--line);
         }
 
-        /* ABOUT */
+        /* WATTPAD SECTION */
 
-        .about-section {
+        .wattpad-section {
             background:
                 linear-gradient(
-                    135deg,
-                    rgba(19, 42, 30, 0.68),
-                    rgba(7, 17, 12, 0.95)
+                    110deg,
+                    rgba(19, 42, 30, 0.78),
+                    rgba(11, 25, 18, 0.84)
                 );
             border-top: 1px solid var(--line);
             border-bottom: 1px solid var(--line);
         }
 
+        /* ABOUT */
+
         .about-content {
-            max-width: 770px;
+            max-width: 760px;
         }
 
         .about-content h2 {
-            margin-top: 13px;
+            margin-top: 11px;
             font-family: "Cormorant Garamond", serif;
             font-size: clamp(42px, 5vw, 58px);
             font-weight: 500;
         }
 
         .about-content p {
-            margin-top: 20px;
+            margin-top: 19px;
             color: var(--muted);
-            font-size: 15px;
+            font-size: 14px;
             line-height: 2;
         }
 
-        /* READERS AND LINKS */
+        /* READER LINKS */
 
         .reader-grid {
             display: grid;
             grid-template-columns: repeat(2, 1fr);
-            gap: 15px;
+            gap: 14px;
         }
 
-        .reader-link {
+        .reader-card {
             display: flex;
             align-items: center;
             justify-content: space-between;
-            gap: 20px;
-            padding: 22px 24px;
+            gap: 15px;
+            padding: 21px 23px;
             border: 1px solid var(--line);
             background: var(--card);
-            transition:
-                border-color 0.25s ease,
-                background 0.25s ease;
+            transition: all 0.25s ease;
         }
 
-        .reader-link:hover {
+        .reader-card:hover {
             border-color: var(--gold);
-            background: rgba(19, 42, 30, 0.95);
+            background: rgba(19, 42, 30, 0.9);
         }
 
-        .reader-link span:first-child {
+        .reader-card span:first-child {
             color: var(--cream);
             font-family: "Cormorant Garamond", serif;
-            font-size: 25px;
+            font-size: 24px;
         }
 
-        .reader-link span:last-child {
+        .reader-card span:last-child {
             color: var(--gold);
-            font-size: 18px;
+            font-size: 17px;
         }
 
         /* CONTACT */
 
         .contact-section {
-            padding: 85px 0 95px;
+            padding: 85px 0;
             text-align: center;
-            border-top: 1px solid var(--line);
             background: rgba(19, 42, 30, 0.3);
+            border-top: 1px solid var(--line);
         }
 
         .contact-section h2 {
-            margin-top: 12px;
+            margin-top: 10px;
             font-family: "Cormorant Garamond", serif;
-            font-size: clamp(40px, 5vw, 56px);
+            font-size: clamp(40px, 5vw, 55px);
             font-weight: 500;
         }
 
         .contact-section p {
-            max-width: 520px;
-            margin: 16px auto 0;
+            max-width: 490px;
+            margin: 14px auto 0;
             color: var(--muted);
-            font-size: 14px;
+            font-size: 13px;
         }
 
         .email-link {
             display: inline-block;
-            margin-top: 25px;
-            color: var(--gold);
-            font-size: 14px;
+            margin-top: 23px;
+            padding-bottom: 4px;
             border-bottom: 1px solid var(--line);
-            padding-bottom: 5px;
+            color: var(--gold);
+            font-size: 13px;
         }
 
         /* FOOTER */
 
         footer {
-            padding: 25px 0;
+            padding: 23px 0;
             border-top: 1px solid var(--line);
             text-align: center;
         }
 
         footer p {
             color: var(--muted);
-            font-size: 11px;
+            font-size: 10px;
             letter-spacing: 0.7px;
         }
 
@@ -604,15 +603,14 @@
             color: var(--gold);
         }
 
-        /* RESPONSIVE */
+        /* MOBILE */
 
         @media (max-width: 850px) {
             .hero {
-                grid-template-columns: 1fr 0.8fr;
-                gap: 30px;
+                gap: 35px;
             }
 
-            .featured-layout {
+            .feature-layout {
                 gap: 35px;
             }
 
@@ -627,31 +625,26 @@
             }
 
             .navbar {
-                min-height: auto;
-                padding: 17px 0;
+                padding: 14px 0;
                 flex-direction: column;
-                gap: 13px;
-            }
-
-            .logo {
-                font-size: 29px;
+                gap: 12px;
             }
 
             nav {
                 justify-content: center;
                 flex-wrap: wrap;
-                gap: 13px 19px;
+                gap: 12px 19px;
             }
 
             nav a {
-                font-size: 10px;
+                font-size: 9px;
             }
 
             .hero {
                 min-height: auto;
                 grid-template-columns: 1fr;
-                gap: 40px;
-                padding-top: 75px;
+                gap: 38px;
+                padding-top: 70px;
                 padding-bottom: 75px;
             }
 
@@ -659,62 +652,25 @@
                 text-align: center;
             }
 
-            .hero-copy p {
+            .hero h1 {
+                font-size: 70px;
+            }
+
+            .hero-description {
                 margin-left: auto;
                 margin-right: auto;
             }
 
-            .hero-copy .button-row {
+            .hero-buttons {
                 justify-content: center;
             }
 
-            .hero-art img {
+            .hero-image img {
                 width: min(270px, 75%);
             }
 
             .section {
-                padding: 75px 0;
-            }
-
-            .featured-layout {
-                grid-template-columns: 1fr;
-                gap: 40px;
-            }
-
-            .featured-cover img {
-                width: min(260px, 80%);
-            }
-
-            .featured-copy {
-                text-align: center;
-            }
-
-            .edition-options {
-                grid-template-columns: 1fr;
-                text-align: left;
-            }
-
-            .india-note {
-                text-align: left;
-            }
-
-            .featured-copy .button-row {
-                justify-content: center;
-            }
-
-            .book-grid {
-                grid-template-columns: 1fr;
-                max-width: 410px;
-                margin: 0 auto;
-                gap: 22px;
-            }
-
-            .book-image img {
-                height: 410px;
-            }
-
-            .reader-grid {
-                grid-template-columns: 1fr;
+                padding: 72px 0;
             }
 
             .section-heading {
@@ -728,31 +684,76 @@
                 margin-right: auto;
             }
 
+            .feature-layout {
+                grid-template-columns: 1fr;
+                gap: 37px;
+            }
+
+            .feature-cover img {
+                width: min(260px, 80%);
+            }
+
+            .feature-content {
+                text-align: center;
+            }
+
+            .edition-notes {
+                grid-template-columns: 1fr;
+                text-align: left;
+            }
+
+            .store-options {
+                text-align: left;
+            }
+
+            .store-buttons {
+                flex-direction: column;
+            }
+
+            .store-buttons .button {
+                width: 100%;
+            }
+
+            .book-grid {
+                grid-template-columns: 1fr;
+                max-width: 390px;
+                margin: 0 auto;
+            }
+
+            .book-image img {
+                height: 390px;
+            }
+
+            .reader-grid {
+                grid-template-columns: 1fr;
+            }
+
             .about-content {
                 text-align: center;
+            }
+
+            .about-content .gold-line {
+                margin-left: auto;
+                margin-right: auto;
             }
         }
 
         @media (max-width: 380px) {
             nav {
-                gap: 12px;
+                gap: 11px;
             }
 
             nav a {
-                font-size: 9px;
-                letter-spacing: 1px;
+                font-size: 8px;
+                letter-spacing: 0.8px;
             }
 
-            .hero-copy h1 {
-                font-size: 53px;
+            .hero h1 {
+                font-size: 60px;
             }
 
             .book-image img {
-                height: 340px;
-            }
-
-            .button {
-                width: 100%;
+                height: 330px;
             }
         }
     </style>
@@ -767,12 +768,11 @@
 
             <a class="logo" href="#home">BelleSacree</a>
 
-            <nav aria-label="Main navigation">
+            <nav>
                 <a href="#home">Home</a>
-                <a href="#editions">Books</a>
-                <a href="#bribooks">BriBooks</a>
-                <a href="#wattpad">Wattpad</a>
+                <a href="#books">Books</a>
                 <a href="#about">About</a>
+                <a href="#readers">Readers</a>
                 <a href="#contact">Contact</a>
             </nav>
 
@@ -782,7 +782,7 @@
 
     <main>
 
-        <!-- HERO -->
+        <!-- HOME -->
 
         <section class="container hero" id="home">
 
@@ -800,17 +800,17 @@
                     Stories Beyond Reality
                 </div>
 
-                <p>
+                <p class="hero-description">
                     Welcome to the world of BelleSacree, where
-                    reality and imagination intertwine. Explore
+                    reality and imagination intertwine. Discover
                     dark fantasy, mysteries, hidden truths, and
                     dreamlike stories that unfold beyond what
                     first appears.
                 </p>
 
-                <div class="button-row">
+                <div class="hero-buttons">
 
-                    <a class="button button-filled" href="#editions">
+                    <a class="button button-filled" href="#books">
                         Explore the Books
                     </a>
 
@@ -823,7 +823,7 @@
             </div>
 
 
-            <div class="hero-art">
+            <div class="hero-image">
 
                 <img
                     src="The%20Reality%20or%20The%20Dream-5.jpeg"
@@ -835,23 +835,23 @@
         </section>
 
 
-        <!-- COMPLETE TRILOGY: KINDLE AND PAPERBACK -->
+        <!-- BOOKS: COMPLETE TRILOGY -->
 
-        <section class="section featured-section" id="editions">
+        <section class="section books-feature" id="books">
 
-            <div class="container featured-layout">
+            <div class="container feature-layout">
 
-                <div class="featured-cover">
+                <div class="feature-cover">
 
                     <img
                         src="The%20Reality%20or%20The%20Dream-5.jpeg"
-                        alt="Cover of The Reality or The Dream? — The Complete Trilogy"
+                        alt="The Reality or The Dream? — The Complete Trilogy cover"
                     >
 
                 </div>
 
 
-                <div class="featured-copy">
+                <div class="feature-content">
 
                     <div class="eyebrow">
                         The Complete Trilogy
@@ -863,7 +863,7 @@
 
                     <div class="gold-line"></div>
 
-                    <p>
+                    <p class="feature-description">
                         Three books. One unfolding mystery.
 
                         <br><br>
@@ -877,20 +877,59 @@
                     </p>
 
 
-                    <div class="edition-options">
+                    <!-- EDITION NOTES -->
 
-                        <!-- KINDLE EDITION -->
+                    <div class="edition-notes">
 
-                        <div class="edition-card">
+                        <div class="exclusive-note">
 
-                            <h3>Kindle Edition</h3>
+                            <strong>Refined Kindle Edition</strong>
 
                             <p>
-                                The complete trilogy in digital
-                                format, featuring improved
-                                continuity and wording and editing
-                                refinements throughout the story.
+                                The Kindle edition features improved
+                                continuity, along with extensive
+                                wording and editing refinements
+                                throughout the trilogy, bringing
+                                greater consistency to the complete
+                                story.
                             </p>
+
+                        </div>
+
+
+                        <div class="exclusive-note">
+
+                            <strong>Additional Features in the Paperback Edition</strong>
+
+                            <p>
+                                The paperback edition includes an
+                                exclusive extra chapter, additional
+                                moments, and a small hand-painted
+                                illustration by BelleSacree, alongside
+                                the complete trilogy.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- INTERNATIONAL AND INDIA PURCHASE OPTIONS -->
+
+                    <div class="store-options">
+
+                        <h3>
+                            Find Your Edition
+                        </h3>
+
+                        <p>
+                            Readers around the world can explore
+                            the book on <strong>Amazon</strong>.
+                            For ebooks, use Books2Read to find
+                            the available store for your region.
+                        </p>
+
+                        <div class="store-buttons">
 
                             <a
                                 class="button button-filled"
@@ -898,63 +937,50 @@
                                 target="_blank"
                                 rel="noopener noreferrer"
                             >
-                                Read on Amazon Kindle
+                                Explore on Amazon
                             </a>
-
-                        </div>
-
-
-                        <!-- PAPERBACK EDITION -->
-
-                        <div class="edition-card">
-
-                            <h3>Paperback Edition</h3>
-
-                            <p>
-                                The printed complete trilogy,
-                                including an exclusive extra
-                                chapter, additional moments, and
-                                a small hand-painted illustration
-                                by BelleSacree.
-                            </p>
 
                             <a
                                 class="button"
-                                href="https://store.pothi.com/book/bellesacree-the-reality-the-dream-the-complete-trilogy/"
+                                href="https://books2read.com/u/ZwxYYE"
                                 target="_blank"
                                 rel="noopener noreferrer"
                             >
-                                Order on Pothi
+                                Find Your Regional Ebook Store
                             </a>
 
                         </div>
 
+
+                        <div class="india-option">
+
+                            <p>
+                                <strong>For readers in India 🇮🇳</strong>
+                            </p>
+
+                            <p>
+                                The paperback is also available
+                                through Pothi.com, offering readers
+                                in India an additional way to order
+                                their printed copy.
+                            </p>
+
+                            <div class="store-buttons">
+
+                                <a
+                                    class="button"
+                                    href="https://store.pothi.com/book/bellesacree-the-reality-the-dream-the-complete-trilogy/"
+                                    target="_blank"
+                                    rel="noopener noreferrer"
+                                >
+                                    Get the Paperback on Pothi
+                                </a>
+
+                            </div>
+
+                        </div>
+
                     </div>
-
-
-                    <div class="india-note">
-
-                        <strong>For readers in India 🇮🇳</strong>
-
-                        <br>
-
-                        The paperback is now available through
-                        Pothi.com! This gives Indian readers
-                        another way to get their copy, especially
-                        those who may not be able to order the
-                        paperback through Amazon.
-
-                    </div>
-
-
-                    <a
-                        class="retailer-link"
-                        href="https://books2read.com/u/ZwxYYE"
-                        target="_blank"
-                        rel="noopener noreferrer"
-                    >
-                        Explore the ebook on other retailers →
-                    </a>
 
                 </div>
 
@@ -963,7 +989,7 @@
         </section>
 
 
-        <!-- BRIBOOKS COLLECTION -->
+        <!-- BRIBOOKS -->
 
         <section class="section" id="bribooks">
 
@@ -980,8 +1006,8 @@
                     </h2>
 
                     <p>
-                        Explore the three individual volumes of
-                        <em>The Reality or The Dream?</em>.
+                        Explore the three individual volumes
+                        of <em>The Reality or The Dream?</em>.
                         Select a cover to visit its book page.
                     </p>
 
@@ -992,7 +1018,7 @@
 
                 <div class="book-grid">
 
-                    <!-- BRIBOOKS BOOK ONE -->
+                    <!-- BOOK ONE -->
 
                     <article class="book-card">
 
@@ -1002,16 +1028,14 @@
                             target="_blank"
                             rel="noopener noreferrer"
                         >
-
                             <img
                                 src="THE%20REALITY%20OR%20THE%20DREAM-3.jpg"
                                 alt="The Secrets Beneath Reality — BriBooks cover"
                                 loading="lazy"
                             >
-
                         </a>
 
-                        <div class="book-info">
+                        <div class="book-details">
 
                             <div class="book-number">
                                 Book One
@@ -1035,7 +1059,7 @@
                     </article>
 
 
-                    <!-- BRIBOOKS BOOK TWO -->
+                    <!-- BOOK TWO -->
 
                     <article class="book-card">
 
@@ -1045,16 +1069,14 @@
                             target="_blank"
                             rel="noopener noreferrer"
                         >
-
                             <img
                                 src="THE%20REALITY%20OR%20THE%20DREAM-2.jpg"
                                 alt="The Unwritten Truth — BriBooks cover"
                                 loading="lazy"
                             >
-
                         </a>
 
-                        <div class="book-info">
+                        <div class="book-details">
 
                             <div class="book-number">
                                 Book Two
@@ -1078,7 +1100,7 @@
                     </article>
 
 
-                    <!-- BRIBOOKS BOOK THREE -->
+                    <!-- BOOK THREE -->
 
                     <article class="book-card">
 
@@ -1088,16 +1110,14 @@
                             target="_blank"
                             rel="noopener noreferrer"
                         >
-
                             <img
                                 src="THE%20REALITY%20OR%20THE%20DREAM.jpg"
                                 alt="The Last Dream — BriBooks cover"
                                 loading="lazy"
                             >
-
                         </a>
 
-                        <div class="book-info">
+                        <div class="book-details">
 
                             <div class="book-number">
                                 Book Three
@@ -1127,9 +1147,9 @@
         </section>
 
 
-        <!-- WATTPAD COLLECTION -->
+        <!-- WATTPAD -->
 
-        <section class="section featured-section" id="wattpad">
+        <section class="section wattpad-section" id="wattpad">
 
             <div class="container">
 
@@ -1146,8 +1166,8 @@
                     <p>
                         Follow the trilogy from its beginning.
                         Each book can be read individually on
-                        Wattpad, with the complete collection
-                        available through the Somnium Trilogy list.
+                        Wattpad, or explored together through
+                        the Somnium Trilogy reading list.
                     </p>
 
                     <div class="gold-line"></div>
@@ -1167,16 +1187,14 @@
                             target="_blank"
                             rel="noopener noreferrer"
                         >
-
                             <img
                                 src="The%20Reality%20or%20The%20Dream.png"
                                 alt="The Secrets Beneath Reality — Wattpad cover"
                                 loading="lazy"
                             >
-
                         </a>
 
-                        <div class="book-info">
+                        <div class="book-details">
 
                             <div class="book-number">
                                 Book One
@@ -1210,16 +1228,14 @@
                             target="_blank"
                             rel="noopener noreferrer"
                         >
-
                             <img
                                 src="Image%203.jpg"
                                 alt="The Unwritten Truth — Wattpad cover"
                                 loading="lazy"
                             >
-
                         </a>
 
-                        <div class="book-info">
+                        <div class="book-details">
 
                             <div class="book-number">
                                 Book Two
@@ -1253,16 +1269,14 @@
                             target="_blank"
                             rel="noopener noreferrer"
                         >
-
                             <img
                                 src="Image%2010.jpg"
                                 alt="The Last Dream — Wattpad cover"
                                 loading="lazy"
                             >
-
                         </a>
 
-                        <div class="book-info">
+                        <div class="book-details">
 
                             <div class="book-number">
                                 Book Three
@@ -1288,7 +1302,7 @@
                 </div>
 
 
-                <p class="collection-note">
+                <p class="collection-footer">
                     Prefer to find all three books together?
 
                     <a
@@ -1305,9 +1319,9 @@
         </section>
 
 
-        <!-- ABOUT BELLESACREE -->
+        <!-- ABOUT -->
 
-        <section class="section about-section" id="about">
+        <section class="section" id="about">
 
             <div class="container">
 
@@ -1350,7 +1364,7 @@
         </section>
 
 
-        <!-- FOLLOW AND DISCOVER -->
+        <!-- READERS -->
 
         <section class="section" id="readers">
 
@@ -1367,7 +1381,7 @@
                     </h2>
 
                     <p>
-                        Discover new updates, explore the stories,
+                        Discover updates, explore the stories,
                         and follow the journey beyond the pages.
                     </p>
 
@@ -1379,7 +1393,7 @@
                 <div class="reader-grid">
 
                     <a
-                        class="reader-link"
+                        class="reader-card"
                         href="https://www.wattpad.com/user/BelleSacree"
                         target="_blank"
                         rel="noopener noreferrer"
@@ -1390,7 +1404,7 @@
 
 
                     <a
-                        class="reader-link"
+                        class="reader-card"
                         href="https://www.instagram.com/bellesacreedreams.official/"
                         target="_blank"
                         rel="noopener noreferrer"
@@ -1401,18 +1415,18 @@
 
 
                     <a
-                        class="reader-link"
+                        class="reader-card"
                         href="https://www.amazon.com/dp/B0HTK9YST5"
                         target="_blank"
                         rel="noopener noreferrer"
                     >
-                        <span>Amazon Kindle</span>
+                        <span>Amazon</span>
                         <span>↗</span>
                     </a>
 
 
                     <a
-                        class="reader-link"
+                        class="reader-card"
                         href="https://books2read.com/u/ZwxYYE"
                         target="_blank"
                         rel="noopener noreferrer"
