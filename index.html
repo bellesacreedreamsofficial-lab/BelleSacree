@@ -2,1494 +2,1027 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <meta name="description" content="The official website of BelleSacree, independent author of dark fantasy, mysteries, and dreamlike fiction. Discover The Reality or The Dream? — The Complete Trilogy.">
-
-    <meta name="theme-color" content="#0B1912">
-
-    <title>BelleSacree | Official Website</title>
-
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-
-    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
-
-    <style>
-        :root {
-            --forest: #132A1E;
-            --deep: #0B1912;
-            --dark: #07110C;
-            --gold: #D6BD83;
-            --cream: #E8DDC4;
-            --muted: #B6B19F;
-            --line: rgba(214, 189, 131, 0.22);
-            --card: rgba(19, 42, 30, 0.58);
-        }
-
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
-
-        html {
-            scroll-behavior: smooth;
-            scroll-padding-top: 90px;
-        }
-
-        body {
-            background:
-                radial-gradient(
-                    ellipse at 50% 0%,
-                    rgba(36, 68, 45, 0.28),
-                    transparent 55%
-                ),
-                var(--dark);
-            color: var(--cream);
-            font-family: "DM Sans", sans-serif;
-            font-weight: 300;
-            line-height: 1.7;
-        }
-
-        a {
-            color: inherit;
-            text-decoration: none;
-        }
-
-        img {
-            display: block;
-            max-width: 100%;
-        }
-
-        .container {
-            width: min(1120px, 88%);
-            margin: 0 auto;
-        }
-
-        /* NAVIGATION */
-
-        header {
-            position: sticky;
-            top: 0;
-            z-index: 100;
-            background: rgba(7, 17, 12, 0.91);
-            backdrop-filter: blur(14px);
-            border-bottom: 1px solid var(--line);
-        }
-
-        .navbar {
-            min-height: 76px;
-            display: flex;
-            align-items: center;
-            justify-content: space-between;
-            gap: 25px;
-        }
-
-        .logo {
-            font-family: "Cormorant Garamond", serif;
-            font-size: 31px;
-            font-weight: 600;
-            letter-spacing: 1.5px;
-            color: var(--gold);
-            white-space: nowrap;
-        }
-
-        nav {
-            display: flex;
-            align-items: center;
-            gap: 28px;
-        }
-
-        nav a {
-            color: var(--muted);
-            font-size: 11px;
-            letter-spacing: 1.5px;
-            text-transform: uppercase;
-            transition: color 0.25s ease;
-        }
-
-        nav a:hover {
-            color: var(--gold);
-        }
-
-        /* TYPOGRAPHY AND SHARED ELEMENTS */
-
-        .eyebrow {
-            color: var(--gold);
-            font-size: 10px;
-            font-weight: 500;
-            letter-spacing: 3px;
-            text-transform: uppercase;
-        }
-
-        .gold-line {
-            width: 58px;
-            height: 1px;
-            margin-top: 22px;
-            background: var(--gold);
-        }
-
-        .section {
-            padding: 95px 0;
-        }
-
-        .section-heading {
-            max-width: 680px;
-            margin-bottom: 42px;
-        }
-
-        .section-heading h2 {
-            margin-top: 12px;
-            font-family: "Cormorant Garamond", serif;
-            font-size: clamp(39px, 5vw, 55px);
-            font-weight: 500;
-            line-height: 1.1;
-        }
-
-        .section-heading p {
-            margin-top: 15px;
-            color: var(--muted);
-            font-size: 13px;
-        }
-
-        .button {
-            display: inline-flex;
-            align-items: center;
-            justify-content: center;
-            min-height: 45px;
-            padding: 11px 20px;
-            border: 1px solid var(--gold);
-            color: var(--gold);
-            font-size: 10px;
-            font-weight: 500;
-            letter-spacing: 1.3px;
-            text-align: center;
-            text-transform: uppercase;
-            transition: all 0.25s ease;
-        }
-
-        .button:hover {
-            background: var(--gold);
-            color: var(--dark);
-            transform: translateY(-2px);
-        }
-
-        .button-filled {
-            background: var(--gold);
-            color: var(--dark);
-        }
-
-        .button-filled:hover {
-            background: var(--cream);
-            border-color: var(--cream);
-        }
-
-        /* HOMEPAGE */
-
-        .hero {
-            min-height: 615px;
-            display: grid;
-            grid-template-columns: 1.1fr 0.9fr;
-            align-items: center;
-            gap: 70px;
-            padding-top: 65px;
-            padding-bottom: 75px;
-        }
-
-        .hero h1 {
-            margin-top: 18px;
-            font-family: "Cormorant Garamond", serif;
-            font-size: clamp(63px, 8vw, 91px);
-            font-weight: 500;
-            line-height: 0.93;
-            letter-spacing: -1px;
-        }
-
-        .hero h1 span {
-            display: block;
-            color: var(--gold);
-            font-style: italic;
-        }
-
-        .hero-subtitle {
-            margin-top: 19px;
-            color: var(--gold);
-            font-family: "Cormorant Garamond", serif;
-            font-size: 25px;
-            letter-spacing: 1px;
-        }
-
-        .hero-description {
-            max-width: 490px;
-            margin-top: 19px;
-            color: var(--muted);
-            font-size: 14px;
-            line-height: 1.9;
-        }
-
-        .hero-buttons {
-            display: flex;
-            flex-wrap: wrap;
-            gap: 12px;
-            margin-top: 27px;
-        }
-
-        .hero-image {
-            position: relative;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-        }
-
-        .hero-image::before {
-            content: "";
-            position: absolute;
-            width: 90%;
-            aspect-ratio: 1;
-            border: 1px solid var(--line);
-            border-radius: 50%;
-            box-shadow: 0 0 75px rgba(53, 89, 55, 0.13);
-        }
-
-        .hero-image img {
-            position: relative;
-            width: min(340px, 82%);
-            max-height: 465px;
-            object-fit: contain;
-            filter: drop-shadow(0 22px 32px rgba(0, 0, 0, 0.45));
-            transition: transform 0.4s ease;
-        }
-
-        .hero-image img:hover {
-            transform: translateY(-6px);
-        }
-
-        /* COMPLETE TRILOGY */
-
-        .books-feature {
-            background:
-                linear-gradient(
-                    110deg,
-                    rgba(19, 42, 30, 0.82),
-                    rgba(11, 25, 18, 0.83)
-                );
-            border-top: 1px solid var(--line);
-            border-bottom: 1px solid var(--line);
-        }
-
-        .feature-layout {
-            display: grid;
-            grid-template-columns: 0.75fr 1.25fr;
-            align-items: center;
-            gap: 65px;
-        }
-
-        .feature-cover {
-            display: flex;
-            justify-content: center;
-        }
-
-        .feature-cover img {
-            width: min(310px, 100%);
-            max-height: 440px;
-            object-fit: contain;
-            box-shadow: 0 24px 50px rgba(0, 0, 0, 0.4);
-            transition: transform 0.35s ease;
-        }
-
-        .feature-cover img:hover {
-            transform: translateY(-5px);
-        }
-
-        .feature-content h2 {
-            margin-top: 11px;
-            font-family: "Cormorant Garamond", serif;
-            font-size: clamp(40px, 5vw, 57px);
-            font-weight: 500;
-            line-height: 1.06;
-        }
-
-        .feature-description {
-            margin-top: 17px;
-            color: var(--muted);
-            font-size: 13px;
-            line-height: 1.9;
-        }
-
-        .edition-notes {
-            display: grid;
-            grid-template-columns: 1fr 1fr;
-            gap: 14px;
-            margin-top: 25px;
-        }
-
-        .exclusive-note {
-            padding: 19px 20px;
-            border: 1px solid var(--line);
-            background: rgba(7, 17, 12, 0.35);
-        }
-
-        .exclusive-note strong {
-            display: block;
-            margin-bottom: 8px;
-            color: var(--gold);
-            font-family: "Cormorant Garamond", serif;
-            font-size: 23px;
-            font-weight: 500;
-            line-height: 1.2;
-        }
-
-        .exclusive-note p {
-            color: var(--muted);
-            font-size: 11px;
-            line-height: 1.8;
-        }
-
-        .store-options {
-            margin-top: 25px;
-            padding: 21px 22px;
-            border-left: 2px solid var(--gold);
-            background: rgba(214, 189, 131, 0.055);
-        }
-
-        .store-options h3 {
-            color: var(--cream);
-            font-family: "Cormorant Garamond", serif;
-            font-size: 25px;
-            font-weight: 500;
-        }
-
-        .store-options p {
-            margin-top: 8px;
-            color: var(--muted);
-            font-size: 12px;
-            line-height: 1.85;
-        }
-
-        .store-options strong {
-            color: var(--gold);
-            font-weight: 500;
-        }
-
-        .store-buttons {
-            display: flex;
-            flex-wrap: wrap;
-            gap: 11px;
-            margin-top: 17px;
-        }
-
-        .store-buttons .button {
-            font-size: 9px;
-            padding: 10px 14px;
-        }
-
-        .india-option {
-            margin-top: 19px;
-            padding-top: 17px;
-            border-top: 1px solid var(--line);
-        }
-
-        .india-option p {
-            margin-top: 5px;
-        }
-
-        /* INDIVIDUAL BOOK COLLECTIONS */
-
-        .book-grid {
-            display: grid;
-            grid-template-columns: repeat(3, 1fr);
-            gap: 24px;
-        }
-
-        .book-card {
-            min-width: 0;
-            padding: 17px;
-            background: var(--card);
-            border: 1px solid var(--line);
-            transition: border-color 0.3s ease, transform 0.3s ease;
-        }
-
-        .book-card:hover {
-            border-color: rgba(214, 189, 131, 0.62);
-            transform: translateY(-5px);
-        }
-
-        .book-image {
-            display: block;
-            overflow: hidden;
-            background: rgba(7, 17, 12, 0.4);
-        }
-
-        .book-image img {
-            width: 100%;
-            height: 350px;
-            object-fit: contain;
-            transition: transform 0.4s ease;
-        }
-
-        .book-card:hover .book-image img {
-            transform: scale(1.025);
-        }
-
-        .book-details {
-            padding: 18px 3px 5px;
-        }
-
-        .book-number {
-            color: var(--gold);
-            font-size: 9px;
-            letter-spacing: 2px;
-            text-transform: uppercase;
-        }
-
-        .book-details h3 {
-            margin-top: 7px;
-            font-family: "Cormorant Garamond", serif;
-            font-size: 25px;
-            font-weight: 500;
-            line-height: 1.16;
-        }
-
-        .book-details p {
-            margin-top: 8px;
-            color: var(--muted);
-            font-size: 11px;
-        }
-
-        .book-link {
-            display: inline-block;
-            margin-top: 14px;
-            padding-bottom: 3px;
-            border-bottom: 1px solid var(--line);
-            color: var(--gold);
-            font-size: 10px;
-            letter-spacing: 1.2px;
-            text-transform: uppercase;
-            transition: color 0.2s ease;
-        }
-
-        .book-link:hover {
-            color: var(--cream);
-        }
-
-        .collection-footer {
-            margin-top: 26px;
-            color: var(--muted);
-            font-size: 12px;
-        }
-
-        .collection-footer a {
-            color: var(--gold);
-            border-bottom: 1px solid var(--line);
-        }
-
-        /* WATTPAD SECTION */
-
-        .wattpad-section {
-            background:
-                linear-gradient(
-                    110deg,
-                    rgba(19, 42, 30, 0.78),
-                    rgba(11, 25, 18, 0.84)
-                );
-            border-top: 1px solid var(--line);
-            border-bottom: 1px solid var(--line);
-        }
-
-        /* ABOUT */
-
-        .about-content {
-            max-width: 760px;
-        }
-
-        .about-content h2 {
-            margin-top: 11px;
-            font-family: "Cormorant Garamond", serif;
-            font-size: clamp(42px, 5vw, 58px);
-            font-weight: 500;
-        }
-
-        .about-content p {
-            margin-top: 19px;
-            color: var(--muted);
-            font-size: 14px;
-            line-height: 2;
-        }
-
-        /* READER LINKS */
-
-        .reader-grid {
-            display: grid;
-            grid-template-columns: repeat(2, 1fr);
-            gap: 14px;
-        }
-
-        .reader-card {
-            display: flex;
-            align-items: center;
-            justify-content: space-between;
-            gap: 15px;
-            padding: 21px 23px;
-            border: 1px solid var(--line);
-            background: var(--card);
-            transition: all 0.25s ease;
-        }
-
-        .reader-card:hover {
-            border-color: var(--gold);
-            background: rgba(19, 42, 30, 0.9);
-        }
-
-        .reader-card span:first-child {
-            color: var(--cream);
-            font-family: "Cormorant Garamond", serif;
-            font-size: 24px;
-        }
-
-        .reader-card span:last-child {
-            color: var(--gold);
-            font-size: 17px;
-        }
-
-        /* CONTACT */
-
-        .contact-section {
-            padding: 85px 0;
-            text-align: center;
-            background: rgba(19, 42, 30, 0.3);
-            border-top: 1px solid var(--line);
-        }
-
-        .contact-section h2 {
-            margin-top: 10px;
-            font-family: "Cormorant Garamond", serif;
-            font-size: clamp(40px, 5vw, 55px);
-            font-weight: 500;
-        }
-
-        .contact-section p {
-            max-width: 490px;
-            margin: 14px auto 0;
-            color: var(--muted);
-            font-size: 13px;
-        }
-
-        .email-link {
-            display: inline-block;
-            margin-top: 23px;
-            padding-bottom: 4px;
-            border-bottom: 1px solid var(--line);
-            color: var(--gold);
-            font-size: 13px;
-        }
-
-        /* FOOTER */
-
-        footer {
-            padding: 23px 0;
-            border-top: 1px solid var(--line);
-            text-align: center;
-        }
-
-        footer p {
-            color: var(--muted);
-            font-size: 10px;
-            letter-spacing: 0.7px;
-        }
-
-        footer span {
-            color: var(--gold);
-        }
-
-        /* MOBILE */
-
-        @media (max-width: 850px) {
-            .hero {
-                gap: 35px;
-            }
-
-            .feature-layout {
-                gap: 35px;
-            }
-
-            .book-image img {
-                height: 300px;
-            }
-        }
-
-        @media (max-width: 650px) {
-            .container {
-                width: 90%;
-            }
-
-            .navbar {
-                padding: 14px 0;
-                flex-direction: column;
-                gap: 12px;
-            }
-
-            nav {
-                justify-content: center;
-                flex-wrap: wrap;
-                gap: 12px 19px;
-            }
-
-            nav a {
-                font-size: 9px;
-            }
-
-            .hero {
-                min-height: auto;
-                grid-template-columns: 1fr;
-                gap: 38px;
-                padding-top: 70px;
-                padding-bottom: 75px;
-            }
-
-            .hero-copy {
-                text-align: center;
-            }
-
-            .hero h1 {
-                font-size: 70px;
-            }
-
-            .hero-description {
-                margin-left: auto;
-                margin-right: auto;
-            }
-
-            .hero-buttons {
-                justify-content: center;
-            }
-
-            .hero-image img {
-                width: min(270px, 75%);
-            }
-
-            .section {
-                padding: 72px 0;
-            }
-
-            .section-heading {
-                text-align: center;
-                margin-left: auto;
-                margin-right: auto;
-            }
-
-            .section-heading .gold-line {
-                margin-left: auto;
-                margin-right: auto;
-            }
-
-            .feature-layout {
-                grid-template-columns: 1fr;
-                gap: 37px;
-            }
-
-            .feature-cover img {
-                width: min(260px, 80%);
-            }
-
-            .feature-content {
-                text-align: center;
-            }
-
-            .edition-notes {
-                grid-template-columns: 1fr;
-                text-align: left;
-            }
-
-            .store-options {
-                text-align: left;
-            }
-
-            .store-buttons {
-                flex-direction: column;
-            }
-
-            .store-buttons .button {
-                width: 100%;
-            }
-
-            .book-grid {
-                grid-template-columns: 1fr;
-                max-width: 390px;
-                margin: 0 auto;
-            }
-
-            .book-image img {
-                height: 390px;
-            }
-
-            .reader-grid {
-                grid-template-columns: 1fr;
-            }
-
-            .about-content {
-                text-align: center;
-            }
-
-            .about-content .gold-line {
-                margin-left: auto;
-                margin-right: auto;
-            }
-        }
-
-        @media (max-width: 380px) {
-            nav {
-                gap: 11px;
-            }
-
-            nav a {
-                font-size: 8px;
-                letter-spacing: 0.8px;
-            }
-
-            .hero h1 {
-                font-size: 60px;
-            }
-
-            .book-image img {
-                height: 330px;
-            }
-        }
-    </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="The official website of BelleSacree, independent author of dark fantasy, mysteries, and dreamlike fiction.">
+<title>BelleSacree | Stories Beyond Reality</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+
+<style>
+:root {
+    --forest: #132A1E;
+    --deep: #0B1912;
+    --gold: #D6BD83;
+    --pale: #E8DDC4;
+    --muted: #B6B19F;
+    --line: rgba(214,189,131,.25);
+}
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    background: var(--forest);
+    color: var(--pale);
+    font-family: 'DM Sans', sans-serif;
+    font-weight: 300;
+    line-height: 1.8;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+a:focus-visible {
+    outline: 2px solid var(--gold);
+    outline-offset: 5px;
+}
+
+/* HEADER */
+
+header {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    min-height: 76px;
+    padding: 15px 8%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: rgba(11,25,18,.97);
+    border-bottom: 1px solid var(--line);
+    backdrop-filter: blur(12px);
+}
+
+.logo {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 32px;
+    letter-spacing: 2px;
+    color: var(--gold);
+}
+
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+nav a {
+    color: var(--muted);
+    font-size: 10px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    transition: color .3s;
+}
+
+nav a:hover {
+    color: var(--gold);
+}
+
+/* GENERAL */
+
+section {
+    padding: 85px 10%;
+    scroll-margin-top: 90px;
+}
+
+h1,
+h2,
+h3 {
+    font-family: 'Cormorant Garamond', serif;
+    font-weight: 400;
+}
+
+.section-label,
+.section-eyebrow {
+    color: var(--gold);
+    font-size: 10px;
+    letter-spacing: 4px;
+    text-transform: uppercase;
+}
+
+.section-title,
+.section-heading {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(38px, 5vw, 58px);
+    font-weight: 400;
+    line-height: 1.15;
+    margin: 10px 0 20px;
+    color: var(--pale);
+}
+
+.intro,
+.section-intro {
+    max-width: 700px;
+    color: var(--muted);
+    line-height: 1.9;
+}
+
+.button {
+    display: inline-block;
+    margin: 10px 7px 10px 0;
+    padding: 12px 23px;
+    border: 1px solid var(--gold);
+    color: var(--gold);
+    font-size: 10px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    transition: .3s;
+}
+
+.button:hover {
+    background: var(--gold);
+    color: var(--deep);
+}
+
+/* BOOK COLLECTION */
+
+.book-collection {
+    padding: 100px 8%;
+    background:
+        radial-gradient(ellipse at 50% 0%, rgba(70,95,67,.13), transparent 55%),
+        var(--deep);
+}
+
+.book-collection .section-intro {
+    margin-bottom: 50px;
+}
+
+.collection-divider {
+    width: 100%;
+    height: 1px;
+    background: var(--line);
+    margin: 85px 0;
+}
+
+.subsection-heading {
+    margin-bottom: 35px;
+}
+
+/* COMPLETE TRILOGY */
+
+.featured-book {
+    display: grid;
+    grid-template-columns: minmax(220px, .85fr) 1.15fr;
+    align-items: center;
+    gap: 65px;
+    padding: 40px;
+    border: 1px solid var(--line);
+    background: var(--forest);
+    margin-top: 45px;
+    box-shadow: 0 20px 55px rgba(0,0,0,.18);
+}
+
+.featured-cover {
+    display: block;
+    max-width: 350px;
+    margin: auto;
+    transition: transform .4s ease;
+}
+
+.featured-cover:hover {
+    transform: translateY(-6px);
+}
+
+.featured-cover img {
+    width: 100%;
+    display: block;
+    box-shadow: 0 18px 45px rgba(0,0,0,.45);
+}
+
+.edition-label {
+    color: var(--gold);
+    font-size: 10px;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    margin-bottom: 15px;
+}
+
+.featured-book h3 {
+    font-size: 42px;
+    line-height: 1.15;
+    margin: 0 0 20px;
+    color: var(--pale);
+}
+
+.featured-book p {
+    color: var(--muted);
+    line-height: 1.9;
+}
+
+.exclusive-note {
+    margin-top: 25px;
+    padding: 20px 22px;
+    border-left: 2px solid var(--gold);
+    background: rgba(214,189,131,.06);
+}
+
+.exclusive-note strong {
+    display: block;
+    color: var(--gold);
+    font-size: 11px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    margin-bottom: 9px;
+}
+
+.exclusive-note p {
+    font-size: 13px;
+    margin: 0;
+}
+
+/* INDIVIDUAL BOOK GRIDS */
+
+.book-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 28px;
+    margin-top: 35px;
+}
+
+.book-card {
+    text-align: center;
+    padding: 25px 20px 30px;
+    background: rgba(19,42,30,.65);
+    border: 1px solid rgba(214,189,131,.16);
+    transition: transform .35s ease, border-color .35s ease,
+                background .35s ease;
+}
+
+.book-card:hover {
+    transform: translateY(-7px);
+    border-color: var(--gold);
+    background: rgba(19,42,30,.95);
+}
+
+.book-cover-link {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    margin-bottom: 25px;
+}
+
+.book-cover-link img {
+    width: 100%;
+    max-width: 230px;
+    height: 330px;
+    object-fit: contain;
+    display: block;
+    filter: drop-shadow(0 12px 18px rgba(0,0,0,.38));
+    transition: transform .35s ease;
+}
+
+.book-cover-link:hover img {
+    transform: scale(1.035);
+}
+
+.book-number {
+    color: var(--gold);
+    font-size: 10px;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    margin: 0 0 8px;
+}
+
+.book-card h3 {
+    font-size: 27px;
+    line-height: 1.2;
+    color: var(--pale);
+    margin: 8px 0 12px;
+}
+
+.book-card p {
+    font-size: 12px;
+    color: var(--muted);
+}
+
+.card-link {
+    display: inline-block;
+    margin-top: 12px;
+    color: var(--gold);
+    font-size: 10px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    border-bottom: 1px solid rgba(214,189,131,.5);
+    padding-bottom: 4px;
+    transition: color .3s;
+}
+
+.card-link:hover {
+    color: var(--pale);
+}
+
+/* WATTPAD COLLECTION FEATURE */
+
+.wattpad-intro {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 20px;
+    margin-bottom: 30px;
+}
+
+.wattpad-intro .section-intro {
+    margin-bottom: 0;
+}
+
+/* ABOUT */
+
+.about {
+    background: var(--deep);
+}
+
+.about-content {
+    max-width: 760px;
+}
+
+.about-content p {
+    color: var(--muted);
+    font-size: 15px;
+}
+
+/* READER LINKS */
+
+.reader {
+    background: #102319;
+}
+
+.social-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px;
+    margin-top: 30px;
+}
+
+.social-card {
+    padding: 25px;
+    border: 1px solid var(--line);
+    transition: .3s;
+}
+
+.social-card:hover {
+    border-color: var(--gold);
+    background: rgba(214,189,131,.05);
+}
+
+.social-card h3 {
+    color: var(--gold);
+    font-size: 27px;
+    margin: 0 0 5px;
+}
+
+.social-card p {
+    color: var(--muted);
+    font-size: 12px;
+}
+
+/* CONTACT */
+
+.contact {
+    text-align: center;
+    background:
+        radial-gradient(ellipse at center, rgba(70,95,67,.2), transparent 70%);
+}
+
+.contact .intro {
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.email {
+    display: inline-block;
+    margin-top: 15px;
+    color: var(--gold);
+    border-bottom: 1px solid var(--gold);
+    font-size: 14px;
+}
+
+/* FOOTER */
+
+footer {
+    padding: 30px 8%;
+    text-align: center;
+    border-top: 1px solid var(--line);
+    color: var(--muted);
+    font-size: 11px;
+    letter-spacing: 1px;
+}
+
+/* MOBILE */
+
+@media (max-width: 800px) {
+    .featured-book {
+        grid-template-columns: 1fr;
+        gap: 35px;
+        padding: 28px;
+    }
+
+    .featured-cover {
+        max-width: 280px;
+    }
+
+    .featured-book h3 {
+        font-size: 36px;
+    }
+}
+
+@media (max-width: 750px) {
+    header {
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    nav {
+        justify-content: center;
+        gap: 16px;
+    }
+
+    nav a {
+        font-size: 9px;
+    }
+
+    section {
+        padding: 65px 7%;
+    }
+
+    .book-collection {
+        padding: 75px 6%;
+    }
+
+    .book-grid {
+        grid-template-columns: 1fr;
+        max-width: 380px;
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .book-cover-link img {
+        max-width: 245px;
+    }
+
+    .social-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .collection-divider {
+        margin: 65px 0;
+    }
+
+    .wattpad-intro {
+        display: block;
+    }
+}
+</style>
 </head>
 
-<body>
+<body id="home">
 
-    <!-- HEADER -->
+<header>
+    <a class="logo" href="#home">BelleSacree</a>
 
-    <header>
-        <div class="container navbar">
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#books">Books</a>
+        <a href="#about">About</a>
+        <a href="#reader">Readers</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
 
-            <a class="logo" href="#home">BelleSacree</a>
+<main>
 
-            <nav>
-                <a href="#home">Home</a>
-                <a href="#books">Books</a>
-                <a href="#about">About</a>
-                <a href="#readers">Readers</a>
-                <a href="#contact">Contact</a>
-            </nav>
+<!-- BOOK COLLECTION -->
 
-        </div>
-    </header>
+<section class="book-collection" id="books">
 
+    <p class="section-eyebrow">The world of BelleSacree</p>
 
-    <main>
+    <h1 class="section-heading">Stories Beyond Reality</h1>
 
-        <!-- HOME -->
-
-        <section class="container hero" id="home">
-
-            <div class="hero-copy">
-
-                <div class="eyebrow">
-                    Independent Author
-                </div>
-
-                <h1>
-                    Belle<span>Sacree</span>
-                </h1>
-
-                <div class="hero-subtitle">
-                    Stories Beyond Reality
-                </div>
-
-                <p class="hero-description">
-                    Welcome to the world of BelleSacree, where
-                    reality and imagination intertwine. Discover
-                    dark fantasy, mysteries, hidden truths, and
-                    dreamlike stories that unfold beyond what
-                    first appears.
-                </p>
-
-                <div class="hero-buttons">
-
-                    <a class="button button-filled" href="#books">
-                        Explore the Books
-                    </a>
-
-                    <a class="button" href="#wattpad">
-                        Read on Wattpad
-                    </a>
-
-                </div>
-
-            </div>
+    <p class="section-intro">
+        Three books. One tangled history. A world where dreams,
+        forgotten truths, and reality are never quite what they seem.
+        Explore the different editions and discover the stories.
+    </p>
 
 
-            <div class="hero-image">
+    <!-- COMPLETE TRILOGY -->
+
+    <div class="featured-book">
+
+        <div>
+            <a class="featured-cover"
+               href="https://www.amazon.com/dp/B0HTK9YST5"
+               target="_blank"
+               rel="noopener noreferrer"
+               aria-label="Explore the complete trilogy on Amazon">
 
                 <img
                     src="The%20Reality%20or%20The%20Dream-5.jpeg"
-                    alt="The Reality or The Dream? — The Complete Trilogy"
-                >
+                    alt="The Reality or The Dream? Complete Trilogy cover">
 
-            </div>
+            </a>
+        </div>
 
-        </section>
+        <div>
 
+            <p class="edition-label">
+                The Complete Trilogy
+            </p>
 
-        <!-- BOOKS: COMPLETE TRILOGY -->
+            <h3>The Reality or The Dream?</h3>
 
-        <section class="section books-feature" id="books">
+            <p>
+                Experience all three books in one collection.
+                Follow Sacrée through forgotten histories, strange
+                encounters, hidden truths, and the mysteries that
+                connect three extraordinary stories.
+            </p>
 
-            <div class="container feature-layout">
+            <p>
+                Includes all three books:
+                <em>The Secrets Beneath Reality</em>,
+                <em>The Unwritten Truth</em>, and
+                <em>The Last Dream</em>.
+            </p>
 
-                <div class="feature-cover">
 
-                    <img
-                        src="The%20Reality%20or%20The%20Dream-5.jpeg"
-                        alt="The Reality or The Dream? — The Complete Trilogy cover"
-                    >
+            <div class="exclusive-note">
 
-                </div>
-
-
-                <div class="feature-content">
-
-                    <div class="eyebrow">
-                        The Complete Trilogy
-                    </div>
-
-                    <h2>
-                        The Reality or The Dream?
-                    </h2>
-
-                    <div class="gold-line"></div>
-
-                    <p class="feature-description">
-                        Three books. One unfolding mystery.
-
-                        <br><br>
-
-                        Enter the world of Sacrée, Rejeté, and
-                        the secrets hidden between reality and
-                        dreams. The complete trilogy brings
-                        together <em>The Secrets Beneath Reality</em>,
-                        <em>The Unwritten Truth</em>, and
-                        <em>The Last Dream</em>.
-                    </p>
-
-
-                    <!-- EDITION NOTES -->
-
-                    <div class="edition-notes">
-
-                        <div class="exclusive-note">
-
-                            <strong>Refined Kindle Edition</strong>
-
-                            <p>
-                                The Kindle edition features improved
-                                continuity, along with extensive
-                                wording and editing refinements
-                                throughout the trilogy, bringing
-                                greater consistency to the complete
-                                story.
-                            </p>
-
-                        </div>
-
-
-                        <div class="exclusive-note">
-
-                            <strong>Additional Features in the Paperback Edition</strong>
-
-                            <p>
-                                The paperback edition includes an
-                                exclusive extra chapter, additional
-                                moments, and a small hand-painted
-                                illustration by BelleSacree, alongside
-                                the complete trilogy.
-                            </p>
-
-                        </div>
-
-                    </div>
-
-
-                    <!-- INTERNATIONAL AND INDIA PURCHASE OPTIONS -->
-
-                    <div class="store-options">
-
-                        <h3>
-                            Find Your Edition
-                        </h3>
-
-                        <p>
-                            Readers around the world can explore
-                            the book on <strong>Amazon</strong>.
-                            For ebooks, use Books2Read to find
-                            the available store for your region.
-                        </p>
-
-                        <div class="store-buttons">
-
-                            <a
-                                class="button button-filled"
-                                href="https://www.amazon.com/dp/B0HTK9YST5"
-                                target="_blank"
-                                rel="noopener noreferrer"
-                            >
-                                Explore on Amazon
-                            </a>
-
-                            <a
-                                class="button"
-                                href="https://books2read.com/u/ZwxYYE"
-                                target="_blank"
-                                rel="noopener noreferrer"
-                            >
-                                Find Your Regional Ebook Store
-                            </a>
-
-                        </div>
-
-
-                        <div class="india-option">
-
-                            <p>
-                                <strong>For readers in India 🇮🇳</strong>
-                            </p>
-
-                            <p>
-                                The paperback is also available
-                                through Pothi.com, offering readers
-                                in India an additional way to order
-                                their printed copy.
-                            </p>
-
-                            <div class="store-buttons">
-
-                                <a
-                                    class="button"
-                                    href="https://store.pothi.com/book/bellesacree-the-reality-the-dream-the-complete-trilogy/"
-                                    target="_blank"
-                                    rel="noopener noreferrer"
-                                >
-                                    Get the Paperback on Pothi
-                                </a>
-
-                            </div>
-
-                        </div>
-
-                    </div>
-
-                </div>
-
-            </div>
-
-        </section>
-
-
-        <!-- BRIBOOKS -->
-
-        <section class="section" id="bribooks">
-
-            <div class="container">
-
-                <div class="section-heading">
-
-                    <div class="eyebrow">
-                        The Individual Volumes
-                    </div>
-
-                    <h2>
-                        The BriBooks Editions
-                    </h2>
-
-                    <p>
-                        Explore the three individual volumes
-                        of <em>The Reality or The Dream?</em>.
-                        Select a cover to visit its book page.
-                    </p>
-
-                    <div class="gold-line"></div>
-
-                </div>
-
-
-                <div class="book-grid">
-
-                    <!-- BOOK ONE -->
-
-                    <article class="book-card">
-
-                        <a
-                            class="book-image"
-                            href="https://www.bribooks.com/bookstore/the-reality-or-the-dream-by-saumya-poddar/"
-                            target="_blank"
-                            rel="noopener noreferrer"
-                        >
-                            <img
-                                src="THE%20REALITY%20OR%20THE%20DREAM-3.jpg"
-                                alt="The Secrets Beneath Reality — BriBooks cover"
-                                loading="lazy"
-                            >
-                        </a>
-
-                        <div class="book-details">
-
-                            <div class="book-number">
-                                Book One
-                            </div>
-
-                            <h3>
-                                The Secrets Beneath Reality
-                            </h3>
-
-                            <a
-                                class="book-link"
-                                href="https://www.bribooks.com/bookstore/the-reality-or-the-dream-by-saumya-poddar/"
-                                target="_blank"
-                                rel="noopener noreferrer"
-                            >
-                                View Book →
-                            </a>
-
-                        </div>
-
-                    </article>
-
-
-                    <!-- BOOK TWO -->
-
-                    <article class="book-card">
-
-                        <a
-                            class="book-image"
-                            href="https://www.bribooks.com/bookstore/the-reality-or-the-dream-ii-by-saumya-poddar/"
-                            target="_blank"
-                            rel="noopener noreferrer"
-                        >
-                            <img
-                                src="THE%20REALITY%20OR%20THE%20DREAM-2.jpg"
-                                alt="The Unwritten Truth — BriBooks cover"
-                                loading="lazy"
-                            >
-                        </a>
-
-                        <div class="book-details">
-
-                            <div class="book-number">
-                                Book Two
-                            </div>
-
-                            <h3>
-                                The Unwritten Truth
-                            </h3>
-
-                            <a
-                                class="book-link"
-                                href="https://www.bribooks.com/bookstore/the-reality-or-the-dream-ii-by-saumya-poddar/"
-                                target="_blank"
-                                rel="noopener noreferrer"
-                            >
-                                View Book →
-                            </a>
-
-                        </div>
-
-                    </article>
-
-
-                    <!-- BOOK THREE -->
-
-                    <article class="book-card">
-
-                        <a
-                            class="book-image"
-                            href="https://www.bribooks.com/bookstore/the-reality-or-the-dream-iii-by-saumya-poddar/"
-                            target="_blank"
-                            rel="noopener noreferrer"
-                        >
-                            <img
-                                src="THE%20REALITY%20OR%20THE%20DREAM.jpg"
-                                alt="The Last Dream — BriBooks cover"
-                                loading="lazy"
-                            >
-                        </a>
-
-                        <div class="book-details">
-
-                            <div class="book-number">
-                                Book Three
-                            </div>
-
-                            <h3>
-                                The Last Dream
-                            </h3>
-
-                            <a
-                                class="book-link"
-                                href="https://www.bribooks.com/bookstore/the-reality-or-the-dream-iii-by-saumya-poddar/"
-                                target="_blank"
-                                rel="noopener noreferrer"
-                            >
-                                View Book →
-                            </a>
-
-                        </div>
-
-                    </article>
-
-                </div>
-
-            </div>
-
-        </section>
-
-
-        <!-- WATTPAD -->
-
-        <section class="section wattpad-section" id="wattpad">
-
-            <div class="container">
-
-                <div class="section-heading">
-
-                    <div class="eyebrow">
-                        Read the Stories Online
-                    </div>
-
-                    <h2>
-                        The Wattpad Editions
-                    </h2>
-
-                    <p>
-                        Follow the trilogy from its beginning.
-                        Each book can be read individually on
-                        Wattpad, or explored together through
-                        the Somnium Trilogy reading list.
-                    </p>
-
-                    <div class="gold-line"></div>
-
-                </div>
-
-
-                <div class="book-grid">
-
-                    <!-- WATTPAD BOOK ONE -->
-
-                    <article class="book-card">
-
-                        <a
-                            class="book-image"
-                            href="https://www.wattpad.com/story/410954424-the-reality-or-the-dream"
-                            target="_blank"
-                            rel="noopener noreferrer"
-                        >
-                            <img
-                                src="The%20Reality%20or%20The%20Dream.png"
-                                alt="The Secrets Beneath Reality — Wattpad cover"
-                                loading="lazy"
-                            >
-                        </a>
-
-                        <div class="book-details">
-
-                            <div class="book-number">
-                                Book One
-                            </div>
-
-                            <h3>
-                                The Secrets Beneath Reality
-                            </h3>
-
-                            <a
-                                class="book-link"
-                                href="https://www.wattpad.com/story/410954424-the-reality-or-the-dream"
-                                target="_blank"
-                                rel="noopener noreferrer"
-                            >
-                                Read on Wattpad →
-                            </a>
-
-                        </div>
-
-                    </article>
-
-
-                    <!-- WATTPAD BOOK TWO -->
-
-                    <article class="book-card">
-
-                        <a
-                            class="book-image"
-                            href="https://www.wattpad.com/story/414185354-the-unwritten-truth"
-                            target="_blank"
-                            rel="noopener noreferrer"
-                        >
-                            <img
-                                src="Image%203.jpg"
-                                alt="The Unwritten Truth — Wattpad cover"
-                                loading="lazy"
-                            >
-                        </a>
-
-                        <div class="book-details">
-
-                            <div class="book-number">
-                                Book Two
-                            </div>
-
-                            <h3>
-                                The Unwritten Truth
-                            </h3>
-
-                            <a
-                                class="book-link"
-                                href="https://www.wattpad.com/story/414185354-the-unwritten-truth"
-                                target="_blank"
-                                rel="noopener noreferrer"
-                            >
-                                Read on Wattpad →
-                            </a>
-
-                        </div>
-
-                    </article>
-
-
-                    <!-- WATTPAD BOOK THREE -->
-
-                    <article class="book-card">
-
-                        <a
-                            class="book-image"
-                            href="https://www.wattpad.com/story/417316635-the-last-dream"
-                            target="_blank"
-                            rel="noopener noreferrer"
-                        >
-                            <img
-                                src="Image%2010.jpg"
-                                alt="The Last Dream — Wattpad cover"
-                                loading="lazy"
-                            >
-                        </a>
-
-                        <div class="book-details">
-
-                            <div class="book-number">
-                                Book Three
-                            </div>
-
-                            <h3>
-                                The Last Dream
-                            </h3>
-
-                            <a
-                                class="book-link"
-                                href="https://www.wattpad.com/story/417316635-the-last-dream"
-                                target="_blank"
-                                rel="noopener noreferrer"
-                            >
-                                Read on Wattpad →
-                            </a>
-
-                        </div>
-
-                    </article>
-
-                </div>
-
-
-                <p class="collection-footer">
-                    Prefer to find all three books together?
-
-                    <a
-                        href="https://www.wattpad.com/list/1866527963"
-                        target="_blank"
-                        rel="noopener noreferrer"
-                    >
-                        Explore the Somnium Trilogy list on Wattpad.
-                    </a>
-                </p>
-
-            </div>
-
-        </section>
-
-
-        <!-- ABOUT -->
-
-        <section class="section" id="about">
-
-            <div class="container">
-
-                <div class="about-content">
-
-                    <div class="eyebrow">
-                        Behind the Stories
-                    </div>
-
-                    <h2>
-                        About BelleSacree
-                    </h2>
-
-                    <div class="gold-line"></div>
-
-                    <p>
-                        BelleSacree is an independent author of
-                        dark fantasy, mysteries, and dreamlike
-                        fiction, drawn to stories where reality
-                        and imagination intertwine.
-                    </p>
-
-                    <p>
-                        The writing explores forgotten histories,
-                        hidden truths, unusual characters,
-                        complicated relationships, and mysteries
-                        that unfold beyond what first appears.
-                    </p>
-
-                    <p>
-                        BelleSacree is the author of
-                        <em>The Reality or The Dream? — The Complete Trilogy</em>,
-                        a young adult fantasy series.
-                    </p>
-
-                </div>
-
-            </div>
-
-        </section>
-
-
-        <!-- READERS -->
-
-        <section class="section" id="readers">
-
-            <div class="container">
-
-                <div class="section-heading">
-
-                    <div class="eyebrow">
-                        Stay Connected
-                    </div>
-
-                    <h2>
-                        Find BelleSacree
-                    </h2>
-
-                    <p>
-                        Discover updates, explore the stories,
-                        and follow the journey beyond the pages.
-                    </p>
-
-                    <div class="gold-line"></div>
-
-                </div>
-
-
-                <div class="reader-grid">
-
-                    <a
-                        class="reader-card"
-                        href="https://www.wattpad.com/user/BelleSacree"
-                        target="_blank"
-                        rel="noopener noreferrer"
-                    >
-                        <span>Wattpad</span>
-                        <span>↗</span>
-                    </a>
-
-
-                    <a
-                        class="reader-card"
-                        href="https://www.instagram.com/bellesacreedreams.official/"
-                        target="_blank"
-                        rel="noopener noreferrer"
-                    >
-                        <span>Instagram</span>
-                        <span>↗</span>
-                    </a>
-
-
-                    <a
-                        class="reader-card"
-                        href="https://www.amazon.com/dp/B0HTK9YST5"
-                        target="_blank"
-                        rel="noopener noreferrer"
-                    >
-                        <span>Amazon</span>
-                        <span>↗</span>
-                    </a>
-
-
-                    <a
-                        class="reader-card"
-                        href="https://books2read.com/u/ZwxYYE"
-                        target="_blank"
-                        rel="noopener noreferrer"
-                    >
-                        <span>Books2Read</span>
-                        <span>↗</span>
-                    </a>
-
-                </div>
-
-            </div>
-
-        </section>
-
-
-        <!-- CONTACT -->
-
-        <section class="contact-section" id="contact">
-
-            <div class="container">
-
-                <div class="eyebrow">
-                    Get in Touch
-                </div>
-
-                <h2>
-                    Contact
-                </h2>
+                <strong>Refined Kindle Edition</strong>
 
                 <p>
-                    For reader messages, book-related enquiries,
-                    and other correspondence, you can reach
-                    BelleSacree by email.
+                    The Kindle edition features improved continuity,
+                    along with extensive wording and editing refinements
+                    throughout the trilogy, bringing greater consistency
+                    to the complete story.
                 </p>
 
-                <a
-                    class="email-link"
-                    href="mailto:bellesacreedreams.official@gmail.com"
-                >
-                    bellesacreedreams.official@gmail.com
+            </div>
+
+
+            <div class="exclusive-note">
+
+                <strong>Additional Features in the Paperback Edition</strong>
+
+                <p>
+                    The paperback edition includes an exclusive extra
+                    chapter, additional moments, and a small hand-painted
+                    illustration by BelleSacree, alongside the complete
+                    trilogy.
+                </p>
+
+            </div>
+
+
+            <p>
+                The paperback edition is available on Amazon for readers
+                outside India. For ebooks, readers can use Books2Read
+                to find the retailer available in their region.
+            </p>
+
+
+            <a class="button"
+               href="https://www.amazon.com/dp/B0HTK9YST5"
+               target="_blank"
+               rel="noopener noreferrer">
+                Discover the Complete Trilogy →
+            </a>
+
+            <a class="button"
+               href="https://books2read.com/u/ZwxYYE"
+               target="_blank"
+               rel="noopener noreferrer">
+                Find Your Regional Ebook Store
+            </a>
+
+
+            <!-- INDIA PAPERBACK OPTION -->
+
+            <div class="exclusive-note">
+
+                <strong>For Readers in India</strong>
+
+                <p>
+                    The paperback edition is also available through
+                    Pothi.com for readers in India. You can order
+                    your copy directly from the link below.
+                </p>
+
+                <a class="button"
+                   href="https://store.pothi.com/book/bellesacree-the-reality-the-dream-the-complete-trilogy/"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    Get the Paperback on Pothi →
                 </a>
 
             </div>
 
-        </section>
-
-    </main>
-
-
-    <!-- FOOTER -->
-
-    <footer>
-
-        <div class="container">
-
-            <p>
-                © 2026 <span>BelleSacree</span>.
-                All rights reserved.
-            </p>
-
         </div>
 
-    </footer>
+    </div>
+
+
+    <!-- BRIBOOKS EDITIONS -->
+
+    <div class="collection-divider"></div>
+
+    <div class="subsection-heading">
+
+        <p class="section-eyebrow">The individual editions</p>
+
+        <h2 class="section-heading">The BriBooks Collection</h2>
+
+        <p class="section-intro">
+            Three separate volumes, each holding another part
+            of the story. Select a cover to visit its book page.
+        </p>
+
+    </div>
+
+    <div class="book-grid">
+
+        <!-- BRIBOOKS BOOK ONE -->
+
+        <article class="book-card">
+
+            <a class="book-cover-link"
+               href="https://www.bribooks.com/bookstore/the-reality-or-the-dream-by-saumya-poddar/"
+               target="_blank"
+               rel="noopener noreferrer"
+               aria-label="View The Secrets Beneath Reality on BriBooks">
+
+                <img
+                    src="THE%20REALITY%20OR%20THE%20DREAM-3.jpg"
+                    alt="The Secrets Beneath Reality BriBooks cover"
+                    loading="lazy">
+
+            </a>
+
+            <p class="book-number">Book I · BriBooks Edition</p>
+
+            <h3>The Secrets Beneath Reality</h3>
+
+            <p>The beginning of the trilogy.</p>
+
+            <a class="card-link"
+               href="https://www.bribooks.com/bookstore/the-reality-or-the-dream-by-saumya-poddar/"
+               target="_blank"
+               rel="noopener noreferrer">
+                View Book ↗
+            </a>
+
+        </article>
+
+
+        <!-- BRIBOOKS BOOK TWO -->
+
+        <article class="book-card">
+
+            <a class="book-cover-link"
+               href="https://www.bribooks.com/bookstore/the-reality-or-the-dream-ii-by-saumya-poddar/"
+               target="_blank"
+               rel="noopener noreferrer"
+               aria-label="View The Unwritten Truth on BriBooks">
+
+                <img
+                    src="THE%20REALITY%20OR%20THE%20DREAM-2.jpg"
+                    alt="The Unwritten Truth BriBooks cover"
+                    loading="lazy">
+
+            </a>
+
+            <p class="book-number">Book II · BriBooks Edition</p>
+
+            <h3>The Unwritten Truth</h3>
+
+            <p>Where the hidden truths unfold.</p>
+
+            <a class="card-link"
+               href="https://www.bribooks.com/bookstore/the-reality-or-the-dream-ii-by-saumya-poddar/"
+               target="_blank"
+               rel="noopener noreferrer">
+                View Book ↗
+            </a>
+
+        </article>
+
+
+        <!-- BRIBOOKS BOOK THREE -->
+
+        <article class="book-card">
+
+            <a class="book-cover-link"
+               href="https://www.bribooks.com/bookstore/the-reality-or-the-dream-iii-by-saumya-poddar/"
+               target="_blank"
+               rel="noopener noreferrer"
+               aria-label="View The Last Dream on BriBooks">
+
+                <img
+                    src="THE%20REALITY%20OR%20THE%20DREAM.jpg"
+                    alt="The Last Dream BriBooks cover"
+                    loading="lazy">
+
+            </a>
+
+            <p class="book-number">Book III · BriBooks Edition</p>
+
+            <h3>The Last Dream</h3>
+
+            <p>Where the story reaches its final chapter.</p>
+
+            <a class="card-link"
+               href="https://www.bribooks.com/bookstore/the-reality-or-the-dream-iii-by-saumya-poddar/"
+               target="_blank"
+               rel="noopener noreferrer">
+                View Book ↗
+            </a>
+
+        </article>
+
+    </div>
+
+
+    <!-- WATTPAD EDITIONS -->
+
+    <div class="collection-divider"></div>
+
+    <div class="wattpad-intro">
+
+        <div>
+            <p class="section-eyebrow">The stories online</p>
+
+            <h2 class="section-heading">The Somnium Trilogy</h2>
+
+            <p class="section-intro">
+                Discover the individual stories on Wattpad.
+                Choose a cover to visit its story.
+            </p>
+        </div>
+
+        <a class="button"
+           href="https://www.wattpad.com/list/1866527963"
+           target="_blank"
+           rel="noopener noreferrer">
+            Explore the Entire Trilogy ↗
+        </a>
+
+    </div>
+
+
+    <div class="book-grid">
+
+        <!-- WATTPAD BOOK ONE -->
+
+        <article class="book-card">
+
+            <a class="book-cover-link"
+               href="https://www.wattpad.com/story/410954424-the-reality-or-the-dream"
+               target="_blank"
+               rel="noopener noreferrer"
+               aria-label="Read The Secrets Beneath Reality on Wattpad">
+
+                <img
+                    src="The%20Reality%20or%20The%20Dream.png"
+                    alt="The Secrets Beneath Reality Wattpad cover"
+                    loading="lazy">
+
+            </a>
+
+            <p class="book-number">Book I · Wattpad</p>
+
+            <h3>The Secrets Beneath Reality</h3>
+
+            <p>Enter the story where it all begins.</p>
+
+            <a class="card-link"
+               href="https://www.wattpad.com/story/410954424-the-reality-or-the-dream"
+               target="_blank"
+               rel="noopener noreferrer">
+                Read on Wattpad ↗
+            </a>
+
+        </article>
+
+
+        <!-- WATTPAD BOOK TWO -->
+
+        <article class="book-card">
+
+            <a class="book-cover-link"
+               href="https://www.wattpad.com/story/414185354-the-unwritten-truth"
+               target="_blank"
+               rel="noopener noreferrer"
+               aria-label="Read The Unwritten Truth on Wattpad">
+
+                <img
+                    src="Image%203.jpg"
+                    alt="The Unwritten Truth Wattpad cover"
+                    loading="lazy">
+
+            </a>
+
+            <p class="book-number">Book II · Wattpad</p>
+
+            <h3>The Unwritten Truth</h3>
+
+            <p>Continue uncovering what lies beneath.</p>
+
+            <a class="card-link"
+               href="https://www.wattpad.com/story/414185354-the-unwritten-truth"
+               target="_blank"
+               rel="noopener noreferrer">
+                Read on Wattpad ↗
+            </a>
+
+        </article>
+
+
+        <!-- WATTPAD BOOK THREE -->
+
+        <article class="book-card">
+
+            <a class="book-cover-link"
+               href="https://www.wattpad.com/story/417316635-the-last-dream"
+               target="_blank"
+               rel="noopener noreferrer"
+               aria-label="Read The Last Dream on Wattpad">
+
+                <img
+                    src="Image%2010.jpg"
+                    alt="The Last Dream Wattpad cover"
+                    loading="lazy">
+
+            </a>
+
+            <p class="book-number">Book III · Wattpad</p>
+
+            <h3>The Last Dream</h3>
+
+            <p>Discover the final part of the story.</p>
+
+            <a class="card-link"
+               href="https://www.wattpad.com/story/417316635-the-last-dream"
+               target="_blank"
+               rel="noopener noreferrer">
+                Read on Wattpad ↗
+            </a>
+
+        </article>
+
+    </div>
+
+</section>
+
+
+<!-- ABOUT BELLESACREE -->
+
+<section class="about" id="about">
+
+    <div class="section-label">Behind the Stories</div>
+
+    <h2 class="section-title">About BelleSacree</h2>
+
+    <div class="about-content">
+
+        <p>
+            BelleSacree is an independent author of dark fantasy,
+            mysteries, and dreamlike fiction, drawn to stories
+            where reality and imagination intertwine.
+        </p>
+
+        <p>
+            The writing explores forgotten histories, hidden truths,
+            unusual characters, complicated relationships, and
+            mysteries that unfold beyond what first appears.
+        </p>
+
+        <p>
+            BelleSacree is the author of
+            <em>The Reality or The Dream? — The Complete Trilogy</em>,
+            a young adult fantasy collection.
+        </p>
+
+    </div>
+
+</section>
+
+
+<!-- READERS -->
+
+<section class="reader" id="reader">
+
+    <div class="section-label">Beyond the Pages</div>
+
+    <h2 class="section-title">For the Readers</h2>
+
+    <p class="intro">
+        Discover new chapters, follow the stories,
+        and find BelleSacree across these platforms.
+    </p>
+
+    <div class="social-grid">
+
+        <a class="social-card"
+           href="https://www.wattpad.com/user/BelleSacree"
+           target="_blank"
+           rel="noopener noreferrer">
+
+            <h3>Wattpad</h3>
+
+            <p>Explore the stories and discover new chapters.</p>
+
+            <span class="section-label">Visit Profile ↗</span>
+
+        </a>
+
+
+        <a class="social-card"
+           href="https://www.instagram.com/bellesacreedreams.official/"
+           target="_blank"
+           rel="noopener noreferrer">
+
+            <h3>Instagram</h3>
+
+            <p>Updates, excerpts, and glimpses beyond the pages.</p>
+
+            <span class="section-label">Follow Along ↗</span>
+
+        </a>
+
+
+        <a class="social-card"
+           href="https://www.amazon.com/dp/B0HTK9YST5"
+           target="_blank"
+           rel="noopener noreferrer">
+
+            <h3>Amazon</h3>
+
+            <p>Discover The Reality or The Dream? — The Complete Trilogy.</p>
+
+            <span class="section-label">Explore the Book ↗</span>
+
+        </a>
+
+
+        <a class="social-card"
+           href="https://books2read.com/u/ZwxYYE"
+           target="_blank"
+           rel="noopener noreferrer">
+
+            <h3>Books2Read</h3>
+
+            <p>Find the trilogy through other available book retailers.</p>
+
+            <span class="section-label">Find the Book ↗</span>
+
+        </a>
+
+    </div>
+
+</section>
+
+
+<!-- CONTACT -->
+
+<section class="contact" id="contact">
+
+    <div class="section-label">Get in Touch</div>
+
+    <h2 class="section-title">Contact</h2>
+
+    <p class="intro">
+        For reader messages, book enquiries, and
+        author-related correspondence:
+    </p>
+
+    <a class="email"
+       href="mailto:bellesacreedreams.official@gmail.com">
+        bellesacreedreams.official@gmail.com
+    </a>
+
+</section>
+
+</main>
+
+
+<footer>
+    © 2026 BelleSacree · All rights reserved.
+</footer>
 
 </body>
 </html>
